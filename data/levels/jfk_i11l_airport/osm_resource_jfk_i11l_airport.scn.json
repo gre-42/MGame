@@ -111,124 +111,33 @@
       ],
       "entrance_textures": [
         {
-          "facade": ["#wall_facade_bricks_red_Base", "#concrete1_2K_wh_Detail"],
+          "facade": ["#wall_facade_plaster_white_Base", "#concrete1_2K_wh_Detail"],
           "material": "surface_base_stone",
           "interior": {
-            "window_light_ambient": "showcase",
-            "facade_edge_size": [2, 0],
-            "facade_inner_size": [2, 0.7],
-            "interior_size": [7, 4, 0.5],
+            "window_light_ambient": "glass_facade",
+            "facade_edge_size": [0.5, 0.5],
+            "facade_inner_size": [0.7, 0.7],
+            "interior_size": [5, 3, 4],
             "left": "#room.left",
             "right": "#room.right",
             "floor": "#room.floor",
             "ceiling": "#room.ceiling",
-            "back": "#TCom_Shops0106_S",
-            "front_specular": "#gray"
-          }
-        },
-        {
-          "facade": ["#wall_facade_bricks_red_Base", "#concrete1_2K_wh_Detail"],
-          "material": "surface_base_stone",
-          "interior": {
-            "window_light_ambient": "showcase",
-            "facade_edge_size": [2, 0],
-            "facade_inner_size": [2, 0.7],
-            "interior_size": [7, 4, 0.5],
-            "left": "#room.left",
-            "right": "#room.right",
-            "floor": "#room.floor",
-            "ceiling": "#room.ceiling",
-            "back": "#TCom_Shops0200_S",
+            "back": "#room.back",
             "front_specular": "#gray"
           }
         }
       ],
       "facade_textures": [
         {
-          "facade": ["#Plaster003_Base", "#concrete1_2K_wh_Detail"],
-          "material": "surface_base_stone",
-          "max_height": 5
-        },
-        {
           "facade": ["#Plaster003_Gray_Base", "#concrete1_2K_wh_Detail"],
           "material": "surface_base_stone",
           "max_height": 5
         },
         {
-          "selector": "brick",
-          "facade": ["#wall_facade_bricks_red_Base", "#concrete1_2K_wh_Detail"],
+          "facade": ["#wall_facade_plaster_white_Base", "#concrete1_2K_wh_Detail"],
           "material": "surface_base_stone",
           "min_height": 5,
-          "max_height": 50,
-          "interior": {
-            "window_light_ambient": "punched_window",
-            "facade_edge_size": [0.5, 0.5],
-            "facade_inner_size": [1.4, 1.4],
-            "interior_size": [1.5, 1.5, 0.2],
-            "left": "#DE21F2_industryWindow00001_left",
-            "right": "#DE21F2_industryWindow00001_right",
-            "floor": "#DE21F2_industryWindow00001_bottom",
-            "ceiling": "#DE21F2_industryWindow00001_top",
-            "back": "#DE21F2_industryWindow00001_512",
-            "back_specular": "#DE21F2_industryWindow00001_512_specular"
-          }
-        },
-        {
-          "facade": ["#wall_facade_plaster_orange_Base", "#concrete1_2K_wh_Detail"],
-          "material": "surface_base_stone",
-          "min_height": 5,
-          "max_height": 50,
-          "interior": {
-            "window_light_ambient": "punched_window",
-            "facade_edge_size": [0.5, 0.5],
-            "facade_inner_size": [1.4, 1.4],
-            "interior_size": [1.5, 1.5, 0.2],
-            "left": "#DE21F2_industryWindow00001_left",
-            "right": "#DE21F2_industryWindow00001_right",
-            "floor": "#DE21F2_industryWindow00001_bottom",
-            "ceiling": "#DE21F2_industryWindow00001_top",
-            "back": "#DE21F2_industryWindow00001_512",
-            "back_specular": "#DE21F2_industryWindow00001_512_specular"
-          }
-        },
-        {
-          "facade": ["#wall_facade_plaster_white_Base", "#concrete1_2K_wh_Detail"],
-          "material": "surface_base_stone",
-          "min_height": 50,
-          "interior": {
-            "window_light_ambient": "glass_facade",
-            "facade_edge_size": [0.5, 0.5],
-            "facade_inner_size": [0.7, 0.7],
-            "interior_size": [5, 3, 4],
-            "left": "#DallasW_negx",
-            "right": "#DallasW_posx",
-            "floor": "#DallasW_negy",
-            "ceiling": "#DallasW_posy",
-            "back": "#DallasW_posz",
-            "front_specular": "#gray"
-          }
-        },
-        {
-          "facade": ["#wall_facade_plaster_white_Base", "#concrete1_2K_wh_Detail"],
-          "material": "surface_base_stone",
-          "min_height": 50,
-          "interior": {
-            "window_light_ambient": "glass_facade",
-            "facade_edge_size": [0.5, 0.5],
-            "facade_inner_size": [0.7, 0.7],
-            "interior_size": [5, 3, 4],
-            "left": "#MarriottMadisonWest_negx",
-            "right": "#MarriottMadisonWest_posx",
-            "floor": "#MarriottMadisonWest_negy",
-            "ceiling": "#MarriottMadisonWest_posy",
-            "back": "#MarriottMadisonWest_posz",
-            "front_specular": "#gray"
-          }
-        },
-        {
-          "facade": ["#wall_facade_plaster_white_Base", "#concrete1_2K_wh_Detail"],
-          "material": "surface_base_stone",
-          "min_height": 50,
+
           "interior": {
             "window_light_ambient": "glass_facade",
             "facade_edge_size": [0.5, 0.5],
@@ -245,7 +154,7 @@
         {
           "facade": ["#MarekWindow00001_512_Base"],
           "material": "surface_base_glass",
-          "min_height": 50
+          "min_height": 5
         }
       ],
       "ceiling_texture": "#Asphalt015",
@@ -272,11 +181,6 @@
       "roof_texture": "#RoofingTiles002Red",
       "roof_rail_texture": "#Metal038",
       "roof_model": "roof",
-      "default_roof_9_2_max_building_height": 50,
-      "default_roof_9_2": {
-        "width": 2,
-        "height": 1
-      },
       "bridge_pier_model": "bridge_pier0",
       "bridge_pier_radius": 1,
       "bridge_pier_textures": [

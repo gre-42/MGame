@@ -89602,7 +89602,6 @@
     <nd ref='-38135' />
     <nd ref='-38136' />
     <tag k='building' v='yes' />
-    <tag k='layer' v='1' />
   </way>
   <way id='-37097' action='modify' visible='true'>
     <nd ref='-38211' />
@@ -194604,6 +194603,19 @@
   <relation id='-334' action='modify' visible='true'>
     <member type='way' ref='284907870' role='outline' />
     <member type='way' ref='447698754' role='part' />
+    <tag k='type' v='building' />
+  </relation>
+  <relation id='-342' action='modify' visible='true'>
+    <member type='way' ref='282936546' role='part' />
+    <member type='way' ref='512995224' role='outline' />
+    <member type='way' ref='282936313' role='outline' />
+    <member type='way' ref='512995223' role='outline' />
+    <member type='way' ref='282936568' role='outline' />
+    <tag k='type' v='building' />
+  </relation>
+  <relation id='-347' action='modify' visible='true'>
+    <member type='way' ref='284907913' role='part' />
+    <member type='way' ref='-18223' role='outline' />
     <tag k='type' v='building' />
   </relation>
   <relation id='174930' timestamp='2025-06-21T01:48:01Z' uid='23023717' user='Geeky Mad' visible='true' version='14' changeset='167895663'>
