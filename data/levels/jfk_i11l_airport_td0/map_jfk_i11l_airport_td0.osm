@@ -2,10 +2,18 @@
 <osm version='0.6' generator='JOSM'>
   <node id='-46828' action='modify' visible='true' lat='40.6449534017' lon='-73.77820757492' />
   <node id='-46829' action='modify' visible='true' lat='40.64489635235' lon='-73.77806437663' />
+  <node id='-47262' action='modify' visible='true' lat='40.64422463846' lon='-73.77883642916' />
+  <node id='-47263' action='modify' visible='true' lat='40.64428168839' lon='-73.77897962745' />
   <way id='-55934' action='modify' visible='true'>
     <nd ref='-46828' />
     <nd ref='-46829' />
     <tag k='spawn:group' v='player0' />
+    <tag k='spawn_line' v='yes' />
+  </way>
+  <way id='-58053' action='modify' visible='true'>
+    <nd ref='-47263' />
+    <nd ref='-47262' />
+    <tag k='spawn:group' v='A319' />
     <tag k='spawn_line' v='yes' />
   </way>
 </osm>

@@ -5,7 +5,7 @@
   {
     "declare_macro": "create_F_35_graphics",
     "content": [
-      {"call": "child_renderable_instance", "arguments": {"name": "F_35$lod_suffix", "node": "car_node$node_suffix", "resource": "F_35$lod_decimate", "included_names": "^Mesh_*"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "F_35$lod_suffix", "node": "car_node$node_suffix", "resource": "F_35$lod_decimate", "included_names": "^Mesh_"}},
       {"comment": "Ailerons"},
       {"call": "child_renderable_instance", "arguments": {"name": "F_35_left_front_aileron$lod_suffix", "node": "left_front_aileron_shift_node$node_suffix", "resource": "F_35$lod_decimate", "included_names": "^Left_Front_Aileron"}},
       {"call": "child_renderable_instance", "arguments": {"name": "F_35_right_front_aileron$lod_suffix", "node": "right_front_aileron_shift_node$node_suffix", "resource": "F_35$lod_decimate", "included_names": "^Right_Front_Aileron"}},
@@ -488,6 +488,7 @@
           "right_front_aileron_wing_ids": [1],
           "left_rear_aileron_wing_ids": [2],
           "right_rear_aileron_wing_ids": [3],
+          "center_rudder_wing_ids": [],
           "left_rudder_wing_ids": [4],
           "right_rudder_wing_ids": [5],
           "left_flap_wing_ids": [0],
@@ -703,7 +704,7 @@
     "content": [
       {
         "required": "%if_pc",
-        "playback": "create_car_cameras_plane",
+        "playback": "create_car_cameras_small_plane",
         "arguments": {
           "cockpit_camera_position": [-0.4, 0.3, -0.3]
         }

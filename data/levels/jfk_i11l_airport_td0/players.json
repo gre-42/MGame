@@ -66,7 +66,7 @@
       },
       "spawn": {
         "group": "player0",
-        "vehicle": { "type": "female_mh" }
+        "vehicle": { "type": "A319" }
       }
     },
     {
@@ -103,50 +103,10 @@
     },
     {
       "inherits_from": ["spawner"],
-      "name": "extra_tiger_tank0",
+      "name": "extra_A319",
       "spawn": {
-        "group": "tank0",
-        "vehicle": { "type": "tiger_tank" }
-      }
-    },
-    {
-      "inherits_from": ["spawner"],
-      "name": "extra_tiger_tank1",
-      "spawn": {
-        "group": "tank1",
-        "vehicle": { "type": "tiger_tank" }
-      }
-    },
-    {
-      "inherits_from": ["spawner"],
-      "name": "extra_tiger_tank2",
-      "spawn": {
-        "group": "tank2",
-        "vehicle": { "type": "tiger_tank" }
-      }
-    },
-    {
-      "inherits_from": ["spawner"],
-      "name": "extra_sports_car0",
-      "spawn": {
-        "group": "car0",
-        "vehicle": { "type": "sports_car0" }
-      }
-    },
-    {
-      "inherits_from": ["spawner"],
-      "name": "extra_F_35",
-      "spawn": {
-        "group": "plane0",
-        "vehicle": { "type": "F_35" }
-      }
-    },
-    {
-      "inherits_from": ["spawner"],
-      "name": "extra_ship0",
-      "spawn": {
-        "group": "ship0",
-        "vehicle": { "type": "ship0" }
+        "group": "A319",
+        "vehicle": { "type": "A319" }
       }
     }
   ]

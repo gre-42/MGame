@@ -1,5 +1,5 @@
 {
-  "declare_macro": "create_car_cameras_plane",
+  "declare_macro": "create_car_cameras_small_plane",
   "content": [
     {"call": "root_node_instance", "arguments": {"dynamics": "moving", "name": "c45_deg_camera_$full_user_name", "position": [0, 2000, 2400], "rotation": [-45, 0, 0], "interpolation": "enabled_wo_checks"}},
     {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix", "name": "follower_camera_$full_user_name", "position": [0, 10, 10], "interpolation": "enabled_wo_checks"}},
