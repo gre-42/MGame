@@ -135,10 +135,10 @@
       }
     }
   },
-  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [-0.7, -0.2, -2.35], "to": [-0.7, -2.5, -2.35]}}, {"comment": "left front"},
-  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [ 0.7, -0.2, -2.35], "to": [ 0.7, -2.5, -2.35]}}, {"comment": "right front"},
-  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [-0.7, -0.2,  2.20], "to": [-0.7, -2.5,  2.20]}}, {"comment": "left rear"},
-  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [ 0.7, -0.2,  2.20], "to": [ 0.7, -2.5,  2.20]}}, {"comment": "right rear"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [-0.7, -1.2, -2.35], "to": [-0.7, -3.5, -2.35]}}, {"comment": "left front"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [ 0.7, -1.2, -2.35], "to": [ 0.7, -3.5, -2.35]}}, {"comment": "right front"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [-0.7, -1.2,  2.20], "to": [-0.7, -3.5,  2.20]}}, {"comment": "left rear"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [ 0.7, -1.2,  2.20], "to": [ 0.7, -3.5,  2.20]}}, {"comment": "right rear"},
   {
     "call": "compound_resource",
     "arguments": {
