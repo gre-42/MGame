@@ -27,7 +27,7 @@
       {
         "particle": {
           "particle": {
-            "resource": "fueguito_blue",
+            "resource": "fueguito_blue_large",
             "air_resistance_halflife": "inf",
             "animation_duration": 2,
             "type": "smoke"
@@ -35,7 +35,24 @@
           "generation_dt": 0.2
         },
         "location": {
-          "position": [0, -0.5, 7],
+          "position": [-5.7, -1.6, 1],
+          "rotation": [0, 0, 0],
+          "scale": 1
+        },
+        "p_reference": 30
+      },
+      {
+        "particle": {
+          "particle": {
+            "resource": "fueguito_blue_large",
+            "air_resistance_halflife": "inf",
+            "animation_duration": 2,
+            "type": "smoke"
+          },
+          "generation_dt": 0.2
+        },
+        "location": {
+          "position": [5.7, -1.6, 1],
           "rotation": [0, 0, 0],
           "scale": 1
         },

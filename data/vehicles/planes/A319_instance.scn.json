@@ -355,7 +355,7 @@
           "vehicle": "car_node$suffix",
           "angle_of_attack_node": "left_front_aileron_node$suffix",
           "brake_angle_node": "left_flap_node$suffix",
-          "position": [-4, -0.2, -0.2],
+          "position": [-8.7, 0, 1],
           "rotation": [0, 0, 0],
           "fac_v": [0, 300, 600, 850],
           "fac_c": [1, 1, 0.25, 0.125],
@@ -366,7 +366,7 @@
           "wing_id": 0,
           "trail_source": {
             "storage": "trails_white",
-            "position": [-2.5, 0, 3.5],
+            "position": [-7.8, 0.85, 5.6],
             "minimum_velocity": 10
           }
         }
@@ -378,7 +378,7 @@
           "vehicle": "car_node$suffix",
           "angle_of_attack_node": "right_front_aileron_node$suffix",
           "brake_angle_node": "right_flap_node$suffix",
-          "position": [4, -0.2, -0.2],
+          "position": [8.7, 0, 1],
           "rotation": [0, 0, 0],
           "fac_v": [0, 300, 600, 850],
           "fac_c": [1, 1, 0.25, 0.125],
@@ -389,7 +389,7 @@
           "wing_id": 1,
           "trail_source": {
             "storage": "trails_white",
-            "position": [2.5, 0, 3.5],
+            "position": [7.8, 0.85, 5.6],
             "minimum_velocity": 10
           }
         }
@@ -400,8 +400,8 @@
         "arguments": {
           "vehicle": "car_node$suffix",
           "angle_of_attack_node": "left_rear_wing_node$suffix",
-          "position": [-1, -0.2, 6],
-          "rotation": [0, 0, 0],
+          "position": [-3.5, 1.5, 16],
+          "rotation": [-20, 0, 0],
           "fac_v": [0, 300, 600, 850],
           "fac_c": [1, 1, 0.25, 0.125],
           "lift_c": 2,
@@ -417,8 +417,8 @@
         "arguments": {
           "vehicle": "car_node$suffix",
           "angle_of_attack_node": "right_rear_wing_node$suffix",
-          "position": [1, -0.2, 6],
-          "rotation": [0, 0, 0],
+          "position": [3.5, 1.5, 16],
+          "rotation": [-20, 0, 0],
           "fac_v": [0, 300, 600, 850],
           "fac_c": [1, 1, 0.25, 0.125],
           "lift_c": 2,
@@ -434,8 +434,8 @@
         "arguments": {
           "vehicle": "car_node$suffix",
           "angle_of_attack_node": "rudder_node$suffix",
-          "position": [-0.5, 0.5, 6],
-          "rotation": [0, -20, 110],
+          "position": [0, 5, 16],
+          "rotation": [0, -20, 90],
           "fac_v": [0, 300, 600, 850],
           "fac_c": [1, 1, 0.25, 0.125],
           "lift_c": 0,
@@ -450,7 +450,7 @@
         "call": "wing",
         "arguments": {
           "vehicle": "car_node$suffix",
-          "position": [0, -0.2, 2],
+          "position": [0, 0, 0],
           "rotation": [0, 0, 0],
           "fac_v": [0, 300, 600, 850],
           "fac_c": [1, 1, 0.25, 0.125],
@@ -530,10 +530,10 @@
       {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix",                 "name": "right_front_aileron_node$suffix",       "model": {"position": [ 10.4, 0, 2.7], "rotation": [0, -20, 0]}}},
       {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "right_front_aileron_node$suffix", "name": "right_front_aileron_shift_node$suffix", "view":  {"position": [ 10.4, 0, 2.7], "rotation": [0, -20, 0]}}},
       {"comment": "Flaps"},
-      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix"       , "name": "left_flap_node$suffix"       , "model": {"position": [0, 0, 4.2], "rotation": [0,  2, 0]}}},
-      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "left_flap_node$suffix" , "name": "left_flap_shift_node$suffix" , "view":  {"position": [0, 0, 4.2], "rotation": [0,  2, 0]}}},
-      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix"       , "name": "right_flap_node$suffix"      , "model": {"position": [0, 0, 4.2], "rotation": [0, -2, 0]}}},
-      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "right_flap_node$suffix", "name": "right_flap_shift_node$suffix", "view":  {"position": [0, 0, 4.2], "rotation": [0, -2, 0]}}},
+      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix"       , "name": "left_flap_node$suffix"       , "model": {"position": [0, 0, 2], "rotation": [0,  2, 0]}}},
+      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "left_flap_node$suffix" , "name": "left_flap_shift_node$suffix" , "view":  {"position": [0, 0, 2], "rotation": [0,  2, 0]}}},
+      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix"       , "name": "right_flap_node$suffix"      , "model": {"position": [0, 0, 2], "rotation": [0, -2, 0]}}},
+      {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "right_flap_node$suffix", "name": "right_flap_shift_node$suffix", "view":  {"position": [0, 0, 2], "rotation": [0, -2, 0]}}},
       {"comment": "Rear wings"},
       {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "car_node$suffix"            , "name": "left_rear_wing_node$suffix",        "model": {"position": [-2.8, 1.5, 16.5], "rotation": [0,  12, 0]}}},
       {"call": "child_node_instance", "arguments": {"type": "dynamic", "parent": "left_rear_wing_node$suffix" , "name": "left_rear_wing_shift_node$suffix",  "view":  {"position": [-2.8, 1.5, 16.5], "rotation": [0,  12, 0]}}},
