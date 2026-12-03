@@ -5,18 +5,18 @@
   {
     "declare_macro": "create_A319_graphics",
     "content": [
-      {"call": "child_renderable_instance", "arguments": {"name": "A319$lod_suffix", "node": "car_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^(?:custom_vis_|node_)"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319$lod_suffix", "node": "car_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^(?:custom_vis_|node_)"}},
       {"comment": "Ailerons"},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_Left_Front_Aileron$lod_suffix", "node": "left_front_aileron_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Left_Front_Aileron"}},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_Right_Front_Aileron$lod_suffix", "node": "right_front_aileron_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Right_Front_Aileron"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_Left_Front_Aileron$lod_suffix", "node": "left_front_aileron_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Left_Front_Aileron"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_Right_Front_Aileron$lod_suffix", "node": "right_front_aileron_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Right_Front_Aileron"}},
       {"comment": "Flaps"},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_Left_Flap$lod_suffix", "node": "left_flap_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Left_Flap"}},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_Right_Flap$lod_suffix", "node": "right_flap_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Right_Flap"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_Left_Flap$lod_suffix", "node": "left_flap_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Left_Flap"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_Right_Flap$lod_suffix", "node": "right_flap_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Right_Flap"}},
       {"comment": "Rear wings"},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_Left_Rear_Wing$lod_suffix", "node": "left_rear_wing_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Left_Rear_Wing"}},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_Right_Rear_Wing$lod_suffix", "node": "right_rear_wing_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Right_Rear_Wing"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_Left_Rear_Wing$lod_suffix", "node": "left_rear_wing_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Left_Rear_Wing"}},
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_Right_Rear_Wing$lod_suffix", "node": "right_rear_wing_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Right_Rear_Wing"}},
       {"comment": "Rudder"},
-      {"call": "child_renderable_instance", "arguments": {"name": "A319_rudder$lod_suffix", "node": "rudder_shift_node$node_suffix", "resource": "A319$lod_decimate", "included_names": "^Rudder"}}
+      {"call": "child_renderable_instance", "arguments": {"name": "A319_rudder$lod_suffix", "node": "rudder_shift_node$node_suffix", "resource": "A319_mv$lod_decimate", "included_names": "^Rudder"}}
     ]
   },
   {

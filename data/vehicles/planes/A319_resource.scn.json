@@ -5,7 +5,7 @@
       "call": "obj_resource",
       "arguments": {
         "name": "%name",
-        "filename": "file://models/sketchfab.com/A319/$subdir/$name.$mesh",
+        "filename": "file://models/sketchfab.com/A319/$subdir/$filename.$mesh",
         "config": {
           "position": [0, 0, 0],
           "rotation": [0, 180, 0],
@@ -19,16 +19,17 @@
           "aggregate_mode": "none",
           "transformation_mode": "all",
           "triangle_tangent_error_behavior": "zero",
-          "werror": false,
-          "emissive_factor": "%sketchfab_emissive_factor",
-          "ambient_factor": "%sketchfab_ambient_factor",
-          "diffuse_factor": "%sketchfab_diffuse_factor",
-          "specular_factor": "%sketchfab_specular_factor",
+          "emissive_factor": "%default_emissive_factor",
+          "ambient_factor": "%default_ambient_factor",
+          "diffuse_factor": "%default_diffuse_factor",
+          "specular_factor": "%default_specular_factor",
           "shading": {
+            "fog_distances": "%fog_distances",
+            "fog_ambient": "%fog_ambient",
             "fresnel": {
               "min": 0,
               "max": 0.4,
-              "exponent": 5,
+              "exponent": 4,
               "ambient": [1, 1, 1]
             }
           },
@@ -46,6 +47,7 @@
         "playback": "load_A319_part",
         "arguments": {
           "name": "%name",
+          "filename": "%name",
           "subdir": "hitbox",
           "dist_min": 0,
           "dist_max": "inf",
@@ -95,6 +97,7 @@
       "playback": "load_A319_part",
       "arguments": {
         "name": "A319_distancebox",
+        "filename": "A319_distancebox",
         "subdir": "hitbox",
         "dist_min": 0,
         "dist_max": "inf",
@@ -157,7 +160,8 @@
     "content": {
       "playback": "load_A319_part",
       "arguments": {
-        "name": "A319$decimate",
+        "name": "A319_mv$decimate",
+        "filename": "A319$decimate",
         "subdir": "obj",
         "dist_min": "%dist_min",
         "dist_max": "%dist_max",
