@@ -94,6 +94,24 @@
     }
   },
   {
+    "call": "add_blend_map_texture",
+    "arguments": {
+      "name": "Road007_No_Lines_Bright_Detail_Base",
+      "parameters": {
+        "texture": "#Road007_No_Lines_Bright",
+        "min_height": "-inf",
+        "max_height": "inf",
+        "distances": [0, 0, "inf", "inf"],
+        "normal": [0, 0, 0],
+        "cosine": [-1, -1, 1, 1],
+        "scale": [1, 1],
+        "weight": 2,
+        "role": "detail_base",
+        "reweight": "enabled"
+      }
+    }
+  },
+  {
     "exclude": ["%if_android"],
     "call": "add_blend_map_texture",
     "arguments": {
