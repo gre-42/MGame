@@ -11,23 +11,25 @@
       "filenames": ["file://$__DIR__/map_grossglockner_hochalpenstrasse.osm"],
       "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
       "heightmap": "file://$__DIR__/heightmap_large.png",
-      "terrain_grass_textures": [
-        "#Ground037_Rock028_1",
-        "#Ground037_Rock028_8_1",
-        "#Ground037_Rock028_64",
-        "#Ground037_Rock028_256",
-        "#Bushmap_Weight",
-        "#Bushmap_Feather",
-        "#Bushmap_Color",
-        "#Rock028_200_8_Weight",
-        "#Rock028_200_8_Feather",
-        "#Rock028_200_8",
-        "#Rock028_200_128_Weight",
-        "#Rock028_200_128_Feather",
-        "#Rock028_200_128",
-        "#Rock028_200_512_Weight",
-        "#Rock028_200_512_Feather",
-        "#Rock028_200_512"],
+      "terrain_textures": {
+        "grass": [
+          "#Ground037_Rock028_1",
+          "#Ground037_Rock028_8_1",
+          "#Ground037_Rock028_64",
+          "#Ground037_Rock028_256",
+          "#Bushmap_Weight",
+          "#Bushmap_Feather",
+          "#Bushmap_Color",
+          "#Rock028_200_8_Weight",
+          "#Rock028_200_8_Feather",
+          "#Rock028_200_8",
+          "#Rock028_200_128_Weight",
+          "#Rock028_200_128_Feather",
+          "#Rock028_200_128",
+          "#Rock028_200_512_Weight",
+          "#Rock028_200_512_Feather",
+          "#Rock028_200_512"]
+      },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_materials": {
@@ -59,18 +61,22 @@
         "#TimesBlend5",
         "#Ramp5"
       ],
-      "street_crossing_textures": ["#Road007_No_Lines"],
+      "crossing_textures": {
+        "street": ["#Road007_No_Lines"],
+        "path": ["#Gravel010"]
+      },
       "street_textures": [
         {"lanes": 1, "textures": ["#Road007_Base_Detail_Base", "#Gravel010_Detail_Desaturated"]}],
       "window_reflection_map": "#window",
-      "path_crossing_textures": ["#Gravel010"],
       "path_texture": "#Gravel010",
-      "curb_street_texture": "#Rock018",
-      "curb_path_texture": "#Rock018",
-      "curb2_street_texture": null,
-      "curb2_path_texture": null,
-      "air_curb_street_texture": "#Rock018",
-      "air_curb_path_texture": "#Rock018",
+      "curb_textures": {
+        "street": "#Rock018",
+        "path": "#Rock018"
+      },
+      "air_curb_textures": {
+        "street": "#Rock018",
+        "path": "#Rock018"
+      },
       "air_support_texture": "#Concrete020",
       "socle_textures": [
         {

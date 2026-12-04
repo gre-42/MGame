@@ -11,11 +11,13 @@
       "filenames": ["file://$__DIR__/map_forest0.osm"],
       "cache_filename": "file://$__APPDATA__/forest0.cereal.binary",
       "heightmap": "file://$__DIR__/heightmap.pgm",
-      "terrain_undefined_textures": ["#pink"],
-      "terrain_grass_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
+      "terrain_textures": {
+        "undefined": ["#pink"],
+        "grass": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"]
+      },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_materials": {
@@ -42,7 +44,9 @@
         "#TimesBlend5",
         "#Ramp5"
       ],
-      "street_crossing_textures": ["#Road007_No_Lines"],
+      "crossing_textures": {
+        "street": ["#Road007_No_Lines"]
+      },
       "street_textures": [
         {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Ground038_dark27_Detail"]}],
       "racing_line_texture": "#racing_line",

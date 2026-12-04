@@ -19,26 +19,28 @@
           "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
           "heightmap": "file://$__DIR__/heightmap.pgm",
           "grass_foliagemap": "file://textures/noise/foliagemap.png",
-          "terrain_undefined_textures": ["#pink"],
-          "terrain_grass_textures": [
-            "#Gravel010_Base",
-            "#Ground037_island_1",
-            "#Ground037_island_8_1",
-            "#Ground037_island_64",
-            "#Ground037_island_256"],
-          "terrain_flowers_textures": [
-            "#Gravel010_Base",
-            "#Ground037_island_1",
-            "#Ground037_island_8_1",
-            "#Ground037_island_64",
-            "#Ground037_island_256"],
-          "terrain_trees_textures": [
-            "#Gravel010_Base",
-            "#Ground037_island_1",
-            "#Ground037_island_8_1",
-            "#Ground037_island_64",
-            "#Ground037_island_256"],
-          "terrain_stone_textures": ["#black"],
+          "terrain_textures": {
+            "undefined": ["#pink"],
+            "grass": [
+              "#Gravel010_Base",
+              "#Ground037_island_1",
+              "#Ground037_island_8_1",
+              "#Ground037_island_64",
+              "#Ground037_island_256"],
+            "flowers": [
+              "#Gravel010_Base",
+              "#Ground037_island_1",
+              "#Ground037_island_8_1",
+              "#Ground037_island_64",
+              "#Ground037_island_256"],
+            "trees": [
+              "#Gravel010_Base",
+              "#Ground037_island_1",
+              "#Ground037_island_8_1",
+              "#Ground037_island_64",
+              "#Ground037_island_256"],
+            "stone": ["#black"]
+          },
           "bounding_terrain_type": "ocean_ground",
           "default_terrain_type": "grass",
           "terrain_materials": {
@@ -84,10 +86,12 @@
             "#TimesBlend5",
             "#Ramp5"
           ],
-          "street_crossing_textures": ["#Road007_No_Lines"],
-          "taxiway_crossing_textures": ["#Road007_No_Lines"],
-          "runway_crossing_textures": ["#Road007_No_Lines"],
-          "runway_displacement_threshold_crossing_textures": ["#Road007_No_Lines"],
+          "crossing_textures": {
+            "street": ["#Road007_No_Lines"],
+            "taxiway": ["#Road007_No_Lines"],
+            "runway": ["#Road007_No_Lines"],
+            "runway_displacement_threshold": ["#Road007_No_Lines"]
+          },
           "street_textures": [
             {"lanes": 1, "textures": ["#Road007"]}],
           "taxiway_textures": [

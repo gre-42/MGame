@@ -12,12 +12,14 @@
       "cache_filename": "file://$__APPDATA__/retro_race_track1.cereal.binary",
       "heightmap": "file://$__DIR__/../jb/heightmap.pgm",
       "height_scale": 3,
-      "terrain_undefined_textures": ["#pink"],
-      "terrain_grass_textures": [
-        "#Ground037_Sl_1",
-        "#Ground037_Sl_8_1",
-        "#Ground037_Sl_64",
-        "#Ground037_Sl_256"],
+      "terrain_textures": {
+        "undefined": ["#pink"],
+        "grass": [
+          "#Ground037_Sl_1",
+          "#Ground037_Sl_8_1",
+          "#Ground037_Sl_64",
+          "#Ground037_Sl_256"]
+      },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_materials": {
@@ -39,12 +41,14 @@
       "street_materials": "surface_base_tarmac",
       "path_materials": "surface_base_gravel",
       "wall_materials": "surface_base_stone",
-      "street_crossing_textures": ["#Road007_No_Lines"],
+      "crossing_textures": {
+        "street": ["#Road007_No_Lines"],
+        "path": ["#Gravel010"]
+      },
       "street_textures": [
         {"lanes": 1, "textures": ["#Road007_Broad_White_1_Lane_near", "#Road007_Broad_White_1_Lane_far"]}],
       "wall_textures": [
         {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}],
-      "path_crossing_textures": ["#Gravel010"],
       "path_texture": "#Gravel010",
       "barrier_styles": [
         {

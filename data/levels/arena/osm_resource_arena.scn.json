@@ -11,11 +11,13 @@
       "filenames": ["file://$__DIR__/map_arena.osm"],
       "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
       "heightmap": "file://$__DIR__/heightmap.pgm",
-      "terrain_undefined_textures": ["#pink"],
-      "terrain_grass_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
+      "terrain_textures": {
+        "undefined": ["#pink"],
+        "grass": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"]
+      },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_materials": {
@@ -41,7 +43,9 @@
         "#TimesBlend5",
         "#Ramp5"
       ],
-      "path_crossing_textures": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
+      "crossing_textures": {
+        "path": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]
+      },
       "path_textures": [{
         "lanes": 1, "textures": ["#Road007_2_Lanes_Detail_Base", "#Gravel010_Detail"]}],
       "window_reflection_map": "#window",
