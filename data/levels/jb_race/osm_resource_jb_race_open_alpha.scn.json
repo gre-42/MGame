@@ -12,19 +12,21 @@
       "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
       "heightmap": "%loaded_heightmap",
       "grass_foliagemap": "file://textures/noise/foliagemap.png",
-      "terrain_undefined_textures": ["#pink"],
-      "terrain_grass_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
-      "terrain_flowers_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
-      "terrain_trees_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
+      "terrain_textures": {
+        "undefined": ["#pink"],
+        "grass": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"],
+        "flowers": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"],
+        "trees": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"]
+      },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_materials": {
@@ -63,8 +65,10 @@
         "#Ramp_Mud"
       ],
       "path_mudmap": "file://textures/Way_Alpha/Way_Alpha_Long_Grf.png",
-      "street_crossing_textures": ["#Road007_No_Lines"],
-      "path_crossing_textures": ["#Gravel010_Detail"],
+      "crossing_textures": {
+        "street": ["#Road007_No_Lines"],
+        "path": ["#Gravel010_Detail"]
+      },
       "street_textures": [
         {"lanes": 1, "textures": ["#Road007_Alpha"]}],
       "path_textures": [

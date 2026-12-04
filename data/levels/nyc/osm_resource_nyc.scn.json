@@ -13,14 +13,16 @@
         "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
         "heightmap": "file://$__DIR__/heightmap.pgm",
         "heightmap_dilation": 5,
-        "terrain_undefined_textures": ["#pink"],
-        "terrain_grass_textures": ["#Ground037_Sl"],
-        "terrain_elevated_grass_textures": ["#Ground037_Sl"],
-        "terrain_elevated_grass_base_textures": ["#Concrete020"],
-        "terrain_stone_textures": [
-          "#Pavement_ConcreteSidewalk3_Base",
-          "#concrete1_2K_wh_Detail"],
-        "terrain_asphalt_textures": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
+        "terrain_textures": {
+          "undefined": ["#pink"],
+          "grass": ["#Ground037_Sl"],
+          "elevated_grass": ["#Ground037_Sl"],
+          "elevated_grass_base": ["#Concrete020"],
+          "stone": [
+            "#Pavement_ConcreteSidewalk3_Base",
+            "#concrete1_2K_wh_Detail"],
+          "asphalt": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]
+        },
         "bounding_terrain_type": "stone",
         "default_terrain_type": "stone",
         "terrain_materials": {
@@ -51,8 +53,10 @@
           {"lanes": 6, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 6}],
         "street_reflection_map": "#ground",
         "path_reflection_map": "#ground",
-        "terrain_stone_reflection_map": "#ground",
-        "terrain_asphalt_reflection_map": "#ground",
+        "terrain_reflection_maps": {
+          "stone": "#ground",
+          "asphalt": "#ground"
+        },
         "window_reflection_map": "#window",
         "wall_textures": [
           {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}],

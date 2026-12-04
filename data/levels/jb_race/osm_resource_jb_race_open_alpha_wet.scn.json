@@ -12,19 +12,21 @@
       "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
       "heightmap": "%loaded_heightmap",
       "grass_foliagemap": "file://textures/noise/foliagemap.png",
-      "terrain_undefined_textures": ["#pink"],
-      "terrain_grass_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
-      "terrain_flowers_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
-      "terrain_trees_textures": [
-        "#Gravel010_Base",
-        "#Ground037_1",
-        "#Ground037_8"],
+      "terrain_textures": {
+        "undefined": ["#pink"],
+        "grass": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"],
+        "flowers": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"],
+        "trees": [
+          "#Gravel010_Base",
+          "#Ground037_1",
+          "#Ground037_8"]
+      },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_materials": {
@@ -48,8 +50,10 @@
       "wall_materials": "surface_base_stone",
       "street_reflection_map": "#wet_street",
       "path_reflection_map": "#wet_street",
-      "terrain_stone_reflection_map": "#wet_street",
-      "terrain_asphalt_reflection_map": "#wet_street",
+      "terrain_reflection_maps": {
+        "stone": "#wet_street",
+        "asphalt": "#wet_street"
+      },
       "# grass_dirt_texture": "#Ground025",
       "# flowers_dirt_texture": "#Ground025",
       "# trees_dirt_texture": "#Ground025",
@@ -73,8 +77,10 @@
         "#Ramp_Narrow_Wet"
       ],
       "street_mud_textures": ["#Road007_Alpha_ScaledY8"],
-      "street_crossing_textures": ["#Road007_No_Lines"],
-      "path_crossing_textures": ["#Gravel010_Detail"],
+      "crossing_textures": {
+        "street": ["#Road007_No_Lines"],
+        "path": ["#Gravel010_Detail"]
+      },
       "street_textures": [
         {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Gravel010_Detail"]}],
       "path_textures": [
