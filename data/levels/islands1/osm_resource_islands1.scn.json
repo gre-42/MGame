@@ -66,26 +66,28 @@
           "runway_displacement_threshold_materials": "surface_base_tarmac",
           "grass_dirt_texture": "#black",
           "# street_dirt_texture": "#Asphalt016_Dirt",
-          "street_alpha_textures": [
-            "#PlusDetail",
-            "#TimesBlend5",
-            "#Ramp5"
-          ],
-          "taxiway_alpha_textures": [
-            "#PlusDetail",
-            "#TimesBlend5",
-            "#Ramp5"
-          ],
-          "runway_alpha_textures": [
-            "#PlusDetail",
-            "#TimesBlend5",
-            "#Ramp5"
-          ],
-          "runway_displacement_threshold_alpha_textures": [
-            "#PlusDetail",
-            "#TimesBlend5",
-            "#Ramp5"
-          ],
+          "alpha_textures": {
+            "street": [
+              "#PlusDetail",
+              "#TimesBlend5",
+              "#Ramp5"
+            ],
+            "taxiway": [
+              "#PlusDetail",
+              "#TimesBlend5",
+              "#Ramp5"
+            ],
+            "runway": [
+              "#PlusDetail",
+              "#TimesBlend5",
+              "#Ramp5"
+            ],
+            "runway_displacement_threshold": [
+              "#PlusDetail",
+              "#TimesBlend5",
+              "#Ramp5"
+            ]
+          },
           "crossing_textures": {
             "street": ["#Road007_No_Lines"],
             "taxiway": ["#Road007_No_Lines"],

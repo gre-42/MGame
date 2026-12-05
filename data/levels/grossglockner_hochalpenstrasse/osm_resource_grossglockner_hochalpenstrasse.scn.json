@@ -51,16 +51,18 @@
       "street_materials": "surface_base_tarmac",
       "path_materials": "surface_base_gravel",
       "grass_dirt_texture": "#Ground025",
-      "street_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend5",
-        "#Ramp5"
-      ],
-      "path_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend5",
-        "#Ramp5"
-      ],
+      "alpha_textures": {
+        "street": [
+          "#PlusDetail",
+          "#TimesBlend5",
+          "#Ramp5"
+        ],
+        "path": [
+          "#PlusDetail",
+          "#TimesBlend5",
+          "#Ramp5"
+        ]
+      },
       "crossing_textures": {
         "street": ["#Road007_No_Lines"],
         "path": ["#Gravel010"]

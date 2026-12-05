@@ -71,11 +71,13 @@
         "#Ramp_Mud"
       ],
       "path_mudmap": "file://textures/Way_Alpha/Way_Alpha_Long_Grf.png",
-      "street_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend_Narrow_Wet",
-        "#Ramp_Narrow_Wet"
-      ],
+      "alpha_textures": {
+        "street": [
+          "#PlusDetail",
+          "#TimesBlend_Narrow_Wet",
+          "#Ramp_Narrow_Wet"
+        ]
+      },
       "street_mud_textures": ["#Road007_Alpha_ScaledY8"],
       "crossing_textures": {
         "street": ["#Road007_No_Lines"],
