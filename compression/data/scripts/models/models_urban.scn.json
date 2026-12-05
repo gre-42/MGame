@@ -116,6 +116,83 @@
       {
         "call": "obj_resource",
         "arguments": {
+          "name": "airport_navigation_aid",
+          "filename": "file://models/gre42/airport_navigation_aid/airport_navigation_aid.$mesh",
+          "config": {
+            "position": [0, 0, 0],
+            "rotation": [0, 180, 0],
+            "scale": [1.2, 1.2, 1.2],
+            "center_distances": [0, 501],
+            "blend_mode": "off",
+            "alpha_distances": [0, 0, "inf", "inf"],
+            "occluded_pass": "lightmap_black_global_static",
+            "occluder_pass": "lightmap_black_local_instances",
+            "aggregate_mode": "instances_sorted",
+            "transformation_mode": "position_yangle",
+            "triangle_tangent_error_behavior": "zero",
+            "emissive_factor": "%default_emissive_factor",
+            "ambient_factor": "%default_ambient_factor",
+            "diffuse_factor": "%default_diffuse_factor",
+            "specular_factor": "%default_specular_factor",
+            "shading": {
+              "fog_distances": "%fog_distances",
+              "fog_ambient": "%fog_ambient",
+              "fresnel": {
+                "min": 0,
+                "max": 0.4,
+                "exponent": 4,
+                "ambient": [1, 1, 1]
+              }
+            },
+            "physics_material": "attr_visible"
+          }
+        }
+      },
+      {
+        "call": "obj_resource",
+        "arguments": {
+          "name": "airport_navigation_aid_d5",
+          "filename": "file://models/gre42/airport_navigation_aid/airport_navigation_aid.$mesh",
+          "config": {
+            "position": [0, 0, 0],
+            "rotation": [0, 180, 0],
+            "scale": [1.2, 1.2, 1.2],
+            "center_distances": [501, "inf"],
+            "blend_mode": "off",
+            "alpha_distances": [0, 0, "inf", "inf"],
+            "occluded_pass": "lightmap_black_global_static",
+            "occluder_pass": "lightmap_black_local_instances",
+            "aggregate_mode": "instances_sorted",
+            "transformation_mode": "position_yangle",
+            "triangle_tangent_error_behavior": "zero",
+            "emissive_factor": "%default_emissive_factor",
+            "ambient_factor": "%default_ambient_factor",
+            "diffuse_factor": "%default_diffuse_factor",
+            "specular_factor": "%default_specular_factor",
+            "shading": {
+              "fog_distances": "%fog_distances",
+              "fog_ambient": "%fog_ambient",
+              "fresnel": {
+                "min": 0,
+                "max": 0.4,
+                "exponent": 4,
+                "ambient": [1, 1, 1]
+              }
+            },
+            "physics_material": "attr_visible"
+          }
+        }
+      },
+      {
+        "call": "compound_resource",
+        "arguments": {
+          "source_names": ["street_light_blob", "airport_navigation_aid", "airport_navigation_aid_d5"],
+          "dest_name": "airport_navigation_aid_with_blob"
+        }
+      },
+      {
+        "call": "obj_resource",
+        "arguments": {
           "name": "traffic_cone",
           "filename": "file://models/gre42/traffic_cone/traffic_cone.$mesh",
           "config": {
@@ -624,13 +701,13 @@
         "exclude": "%if_android",
         "call": "obj_resource",
         "arguments": {
-          "name": "A319",
+          "name": "A319_d0",
           "filename": "file://models/sketchfab.com/A319/obj/A319.$mesh",
           "config": {
             "position": [0, 2, 0],
             "rotation": [0, -90, 0],
             "scale": [1, 1, 1],
-            "center_distances": [0, "inf"],
+            "center_distances": [0, 500],
             "blend_mode": "off",
             "alpha_distances": [0, 0, "inf", "inf"],
             "occluded_pass": "none",
@@ -654,6 +731,50 @@
             },
             "physics_material": "attr_visible"
           }
+        }
+      },
+      {
+        "exclude": "%if_android",
+        "call": "obj_resource",
+        "arguments": {
+          "name": "A319_d3",
+          "filename": "file://models/sketchfab.com/A319/obj/A319_d3.$mesh",
+          "config": {
+            "position": [0, 2, 0],
+            "rotation": [0, -90, 0],
+            "scale": [1, 1, 1],
+            "center_distances": [500, "inf"],
+            "blend_mode": "off",
+            "alpha_distances": [0, 0, "inf", "inf"],
+            "occluded_pass": "none",
+            "occluder_pass": "lightmap_black_local_instances",
+            "aggregate_mode": "instances_sorted",
+            "transformation_mode": "position_yangle",
+            "triangle_tangent_error_behavior": "zero",
+            "emissive_factor": "%default_emissive_factor",
+            "ambient_factor": "%default_ambient_factor",
+            "diffuse_factor": "%default_diffuse_factor",
+            "specular_factor": "%default_specular_factor",
+            "shading": {
+              "fog_distances": "%fog_distances",
+              "fog_ambient": "%fog_ambient",
+              "fresnel": {
+                "min": 0,
+                "max": 0.4,
+                "exponent": 4,
+                "ambient": [1, 1, 1]
+              }
+            },
+            "physics_material": "attr_visible"
+          }
+        }
+      },
+      {
+        "exclude": "%if_android",
+        "call": "compound_resource",
+        "arguments": {
+          "source_names": ["A319_d0", "A319_d3"],
+          "dest_name": "A319"
         }
       },
       {

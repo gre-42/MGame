@@ -211,14 +211,6 @@
       "racing_line_texture": "#racing_line",
       "racing_line_track": "%loaded_racing_line_track",
       "racing_line_playback": "%loaded_racing_line_playback",
-      "waysides_surface": [
-        {
-          "resources": ["street_light2_with_blob"],
-          "tangential_distance": 30,
-          "normal_distance": 1,
-          "gradient_dx": "nan",
-          "max_gradient": "nan"
-        }],
       "tree_resource_names": [
         "vegetation2.0(hitbox:box_02_1_02_hitbox)",
         "vegetation2.1(hitbox:box_02_1_02_hitbox)",
@@ -226,6 +218,9 @@
         "vegetation2.3(hitbox:box_02_1_02_hitbox)",
         "vegetation2.4(hitbox:box_02_1_02_hitbox)",
         "vegetation2.5(hitbox:box_02_1_02_hitbox)"],
+      "aeroway_navigation_aid_resource_names": [
+        "airport_navigation_aid_with_blob"
+      ],
       "near_grass_resource_names": [
         "bflower2(p:0.1)(min_bdry:1)",
         "grass_tbdpec3r_Ground037_Sl_low(min_bdry:1)",
