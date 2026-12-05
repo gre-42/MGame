@@ -48,31 +48,44 @@
         "ocean_ground": "none",
         "undefined": "none"
       },
-      "street_materials": "surface_base_tarmac",
-      "path_materials": "surface_base_tarmac",
-      "taxiway_materials": "surface_base_tarmac",
-      "runway_materials": "surface_base_tarmac",
-      "runway_displacement_threshold_materials": "surface_base_tarmac",
-      "wall_materials": "surface_base_stone",
+      "street_materials": {
+        "street": "surface_base_tarmac",
+        "path": "surface_base_tarmac",
+        "taxiway": "surface_base_tarmac",
+        "taxilane": "surface_base_tarmac",
+        "runway": "surface_base_tarmac",
+        "runway_displaced_threshold": "surface_base_tarmac",
+        "aeroway_parking_position": "surface_base_tarmac",
+        "wall": "surface_base_stone"
+      },
       "street_dirt_texture": "#Asphalt016_Dirt",
       "crossing_textures": {
         "street": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
         "path": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
         "taxiway": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
+        "taxilane": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
         "runway": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
-        "runway_displacement_threshold": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]
+        "runway_displaced_threshold": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"],
+        "aeroway_parking_position": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]
       },
-      "street_textures": [
-        {"lanes": 1, "textures": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]},
-        {"lanes": 2, "textures": ["#RoadOld_Yellow_Detail_Base", "#Gravel010_Detail"]},
-        {"lanes": 4, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 4},
-        {"lanes": 6, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 6}],
-      "taxiway_textures": [
-        {"lanes": 1, "textures": ["#Road007"]}],
-      "runway_textures": [
-        {"lanes": 1, "textures": ["#Road007"]}],
-      "runway_displacement_threshold_textures": [
-        {"lanes": 1, "textures": ["#Road007"]}],
+      "street_textures": {
+        "street": [
+          {"lanes": 1, "textures": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]},
+          {"lanes": 2, "textures": ["#RoadOld_Yellow_Detail_Base", "#Gravel010_Detail"]},
+          {"lanes": 4, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 4},
+          {"lanes": 6, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 6}],
+        "taxiway": [
+          {"lanes": 1, "textures": ["#Road007"]}],
+        "taxilane": [
+          {"lanes": 1, "textures": ["#Road007"]}],
+        "runway": [
+          {"lanes": 1, "textures": ["#Road007"]}],
+        "runway_displaced_threshold": [
+          {"lanes": 1, "textures": ["#Road007"]}],
+        "aeroway_parking_position": [
+          {"lanes": 1, "textures": ["#Road007"]}],
+        "wall": [{"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}]
+      },
       "street_reflection_map": "#ground",
       "path_reflection_map": "#ground",
       "terrain_reflection_maps": {
@@ -88,21 +101,21 @@
         "path": "#Pavement_ConcreteSidewalk3",
         "taxiway": "#Pavement_ConcreteSidewalk3",
         "runway": "#Pavement_ConcreteSidewalk3",
-        "runway_displacement_threshold": "#Pavement_ConcreteSidewalk3"
+        "runway_displaced_threshold": "#Pavement_ConcreteSidewalk3"
       },
       "curb2_textures": {
         "street": "#Pavement_ConcreteSidewalk3",
         "path": "#Pavement_ConcreteSidewalk3",
         "taxiway": "#Pavement_ConcreteSidewalk3",
         "runway": "#Pavement_ConcreteSidewalk3",
-        "runway_displacement_threshold": "#Pavement_ConcreteSidewalk3"
+        "runway_displaced_threshold": "#Pavement_ConcreteSidewalk3"
       },
       "air_curb_textures": {
         "street": "#Metal038",
         "path": "#Metal038",
         "taxiway": "#Metal038",
         "runway": "#Metal038",
-        "runway_displacement_threshold": "#Metal038"
+        "runway_displaced_threshold": "#Metal038"
       },
       "air_support_texture": "#Concrete020",
       "building_colors": [
@@ -221,17 +234,30 @@
         "Leaf018_2",
         "Leaf018_2_Red",
         "Paper(p:0.3)"],
-      "default_street_width": 8,
+      "default_street_width": {
+        "path": 8,
+        "street": 8,
+        "taxiway": 8,
+        "taxilane": 8,
+        "runway": 8,
+        "runway_displaced_threshold": 8,
+        "aeroway_parking_position": 0.5,
+        "wall": 8
+      },
       "default_lane_width": 4,
       "scale": 1,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_street": 1e-1,
-      "uv_scale_path": 1e-1,
-      "uv_scale_taxiway": 1e-1,
-      "uv_scale_runway": 1e-1,
-      "uv_scale_runway_displacement_threshold": 1e-1,
-      "uv_scale_wall": 1e-1,
+      "uv_scales_street": {
+        "street": 1e-1,
+        "path": 1e-1,
+        "taxiway": 1e-1,
+        "taxilane": 1e-1,
+        "runway": 1e-1,
+        "runway_displaced_threshold": 1e-1,
+        "aeroway_parking_position": 1e-1,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 5,
@@ -266,6 +292,11 @@
         "elevator",
         "construction",
         "corridor"],
+      "included_aeroways": [
+        "taxiway",
+        "taxilane",
+        "parking_position",
+        "runway"],
       "path_tags": [
         "track",
         "tertiary"],

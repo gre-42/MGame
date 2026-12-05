@@ -63,7 +63,7 @@
           "street_materials": "surface_base_tarmac",
           "taxiway_materials": "surface_base_tarmac",
           "runway_materials": "surface_base_tarmac",
-          "runway_displacement_threshold_materials": "surface_base_tarmac",
+          "runway_displaced_threshold_materials": "surface_base_tarmac",
           "grass_dirt_texture": "#black",
           "# street_dirt_texture": "#Asphalt016_Dirt",
           "alpha_textures": {
@@ -82,7 +82,7 @@
               "#TimesBlend5",
               "#Ramp5"
             ],
-            "runway_displacement_threshold": [
+            "runway_displaced_threshold": [
               "#PlusDetail",
               "#TimesBlend5",
               "#Ramp5"
@@ -92,16 +92,14 @@
             "street": ["#Road007_No_Lines"],
             "taxiway": ["#Road007_No_Lines"],
             "runway": ["#Road007_No_Lines"],
-            "runway_displacement_threshold": ["#Road007_No_Lines"]
+            "runway_displaced_threshold": ["#Road007_No_Lines"]
           },
-          "street_textures": [
-            {"lanes": 1, "textures": ["#Road007"]}],
-          "taxiway_textures": [
-            {"lanes": 1, "textures": ["#Road007"]}],
-          "runway_textures": [
-            {"lanes": 1, "textures": ["#Road007"]}],
-          "runway_displacement_threshold_textures": [
-            {"lanes": 1, "textures": ["#Road007"]}],
+          "street_textures": {
+            "street": [{"lanes": 1, "textures": ["#Road007"]}],
+            "taxiway": [{"lanes": 1, "textures": ["#Road007"]}],
+            "runway": [{"lanes": 1, "textures": ["#Road007"]}],
+            "runway_displaced_threshold": [{"lanes": 1, "textures": ["#Road007"]}]
+          },
           "window_reflection_map": "#window",
           "socle_textures": [
             {
@@ -265,7 +263,7 @@
           "uv_scale_street": 1e-1,
           "uv_scale_taxiway": 1e-1,
           "uv_scale_runway": 1e-1,
-          "uv_scale_runway_displacement_threshold": 1e-1,
+          "uv_scale_runway_displaced_threshold": 1e-1,
           "uv_scale_facade": 2.5e-1,
           "uv_scale_ceiling": 1e-1,
           "uv_scale_barrier_wall": 1e0,
@@ -291,6 +289,11 @@
           "only_raceways_and_walls": false,
           "highway_name_pattern": "",
           "excluded_highways": [],
+          "included_aeroways": [
+            "taxiway",
+            "taxilane",
+            "parking_position",
+            "runway"],
           "path_tags": [],
           "smoothed_highways": ["primary"],
           "smoothed_aeroways": ["taxiway", "runway"],
@@ -322,7 +325,7 @@
           "blend_path": true,
           "blend_taxiway": true,
           "blend_runway": true,
-          "blend_runway_displacement_threshold": true,
+          "blend_runway_displaced_threshold": true,
           "emissive_factor": "%default_emissive_factor",
           "ambient_factor": "%default_ambient_factor",
           "diffuse_factor": "%default_diffuse_factor",
