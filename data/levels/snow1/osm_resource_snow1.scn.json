@@ -35,9 +35,12 @@
         "street_hole": "none",
         "building_hole": "none",
         "ocean_ground": "none",
-        "undefined": "none"},
-      "street_materials": "surface_base_snow",
-      "path_materials": "surface_base_snow",
+        "undefined": "none"
+      },
+      "street_materials": {
+        "street": "surface_base_snow",
+        "path": "surface_base_snow"
+      },
       "path_alpha_textures": [
         "#PlusDetail",
         "#TimesBlend5",
@@ -110,15 +113,19 @@
         }],
       "boundary_barrier_style": "tape",
       "boundary_barrier_height": 1.25,
-      "default_street_width": 7,
+      "default_street_width": {
+        "street": 7
+      },
       "scale": 1,
       "height_scale": 3e-1,
       "grass_foliagemap_period": 307.2,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_street": 1e-1,
-      "uv_scale_path": 1e-1,
-      "uv_scale_wall": 1e-1,
+      "uv_scale_street": { 
+        "street": 1e-1,
+        "path": 1e-1,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,

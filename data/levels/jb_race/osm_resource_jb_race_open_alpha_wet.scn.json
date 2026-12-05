@@ -44,10 +44,13 @@
         "street_hole": "none",
         "building_hole": "none",
         "ocean_ground": "none",
-        "undefined": "none"},
-      "street_materials": "surface_base_tarmac|surface_wet",
-      "path_materials": "surface_base_dirt|surface_wet",
-      "wall_materials": "surface_base_stone",
+        "undefined": "none"
+      },
+      "street_materials": {
+        "street": "surface_base_tarmac|surface_wet",
+        "path": "surface_base_dirt|surface_wet",
+        "wall": "surface_base_stone"
+      },
       "street_reflection_map": "#wet_street",
       "path_reflection_map": "#wet_street",
       "terrain_reflection_maps": {
@@ -243,14 +246,18 @@
           "resources": [
             "Stone_model_tex_small(p:0.2)(hitbox:box_02_1_02_hitbox)",
             "desert_rock01_small(p:0.2)(hitbox:box_02_1_02_hitbox)"]}],
-      "default_street_width": 10,
+      "default_street_width": {
+        "street": 10
+      },
       "scale": 1,
       "grass_foliagemap_period": 38.4,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_street": 0.00625,
-      "uv_scale_path": 0.00625,
-      "uv_scale_wall": 1e-1,
+      "uv_scale_street": { 
+        "street": 0.00625,
+        "path": 0.00625,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,

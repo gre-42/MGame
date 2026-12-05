@@ -35,8 +35,11 @@
         "street_hole": "none",
         "building_hole": "none",
         "ocean_ground": "none",
-        "undefined": "none"},
-      "street_materials": "surface_base_foliage",
+        "undefined": "none"
+      },
+      "street_materials": {
+        "street": "surface_base_foliage"
+      },
       "grass_dirt_texture": "#Ground025",
       "street_dirt_texture": "#Asphalt016_Dirt",
       "alpha_textures": {
@@ -49,8 +52,10 @@
       "crossing_textures": {
         "street": ["#Road007_No_Lines"]
       },
-      "street_textures": [
-        {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Ground038_dark27_Detail"]}],
+      "street_textures": {
+        "street": [
+          {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Ground038_dark27_Detail"]}]
+      },
       "racing_line_texture": "#racing_line",
       "racing_line_track": "file://$__DIR__/racing_line_forest0.m",
       "racing_line_playback": "file://$__APPDATA__/$loaded_level_id.checkpoints.m",
@@ -59,7 +64,9 @@
         "Leaf018_2",
         "Leaf018_2_Red",
         "Paper(p:0.1)"],
-      "default_street_width": 10,
+      "default_street_width": {
+        "street": 10
+      },
       "waysides_vertex": [
         {
           "min_dist": 3.5,

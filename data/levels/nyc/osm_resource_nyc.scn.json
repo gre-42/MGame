@@ -42,15 +42,21 @@
           "ocean_ground": "none",
           "undefined": "none"
         },
-        "street_materials": "surface_base_tarmac",
-        "path_materials": "surface_base_tarmac",
-        "wall_materials": "surface_base_stone",
+        "street_materials": {
+          "street": "surface_base_tarmac",
+          "path": "surface_base_tarmac",
+          "wall": "surface_base_stone"
+        },
         "street_dirt_texture": "#Asphalt016_Dirt",
-        "street_textures": [
-          {"lanes": 1, "textures": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]},
-          {"lanes": 2, "textures": ["#RoadOld_Yellow_Detail_Base", "#Gravel010_Detail"]},
-          {"lanes": 4, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 4},
-          {"lanes": 6, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 6}],
+        "street_textures": {
+          "street": [
+            {"lanes": 1, "textures": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]},
+            {"lanes": 2, "textures": ["#RoadOld_Yellow_Detail_Base", "#Gravel010_Detail"]},
+            {"lanes": 4, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 4},
+            {"lanes": 6, "textures": ["#Road007_White_1x_Lane_Detail_Base", "#Gravel010_Detail"], "uvx": 6}],
+          "wall": [
+            {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}]
+        },
         "street_reflection_map": "#ground",
         "path_reflection_map": "#ground",
         "terrain_reflection_maps": {
@@ -302,14 +308,18 @@
           "Leaf018_2",
           "Leaf018_2_Red",
           "Paper(p:0.3)"],
-        "default_street_width": 8,
+        "default_street_width": {
+          "street": 8
+        },
         "default_lane_width": 4,
         "scale": 1,
         "uv_scale_terrain": 3e-1,
         "uv_period_terrain": 512,
-        "uv_scale_street": 1e-1,
-        "uv_scale_path": 1e-1,
-        "uv_scale_wall": 1e-1,
+        "uv_scale_street": { 
+          "street": 1e-1,
+          "path": 1e-1,
+          "wall": 1e-1
+        },
         "uv_scale_facade": 2.5e-1,
         "uv_scale_ceiling": 1e-1,
         "uv_scale_barrier_wall": 5,

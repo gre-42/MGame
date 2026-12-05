@@ -37,18 +37,23 @@
         "street_hole": "none",
         "building_hole": "none",
         "ocean_ground": "none",
-        "undefined": "none"},
-      "street_materials": "surface_base_tarmac",
-      "path_materials": "surface_base_gravel",
-      "wall_materials": "surface_base_stone",
+        "undefined": "none"
+      },
+      "street_materials": {
+        "street": "surface_base_tarmac",
+        "path": "surface_base_gravel",
+        "wall": "surface_base_stone"
+      },
       "crossing_textures": {
         "street": ["#Road007_No_Lines"],
         "path": ["#Gravel010"]
       },
-      "street_textures": [
-        {"lanes": 1, "textures": ["#Road007_Broad_White_1_Lane_near", "#Road007_Broad_White_1_Lane_far"]}],
-      "wall_textures": [
-        {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}],
+      "street_textures": {
+        "street": [
+          {"lanes": 1, "textures": ["#Road007_Broad_White_1_Lane_near", "#Road007_Broad_White_1_Lane_far"]}],
+        "wall": [
+          {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}]
+      },
       "path_texture": "#Gravel010",
       "barrier_styles": [
         {
@@ -102,7 +107,9 @@
         "vegetation1.3(min_bdry:25)(max_bdry:35)(hitbox:box_02_1_02_hitbox)",
         "vegetation1.4(min_bdry:25)(max_bdry:35)(hitbox:box_02_1_02_hitbox)",
         "vegetation1.5(min_bdry:25)(max_bdry:35)(hitbox:box_02_1_02_hitbox)"],
-      "default_street_width": 12,
+      "default_street_width": {
+        "street": 12
+      },
       "scale": 1,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 256,

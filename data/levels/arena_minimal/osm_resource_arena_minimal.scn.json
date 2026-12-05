@@ -18,7 +18,9 @@
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
       "terrain_undefined_materials": "surface_base_stone",
-      "path_materials": "surface_base_gravel",
+      "street_materials": {
+        "path": "surface_base_gravel"
+      },
       "grass_dirt_texture": "#Ground025",
       "crossing_textures": {
         "path": ["#Gravel010"]
@@ -91,11 +93,15 @@
         "grass_tbdpec3r",
         "bflower(p:0.1)",
         "bamboo(p:0.05)(min_bdry:3)(max_bdry:8)"],
-      "default_street_width": 5,
+      "default_street_width": {
+        "street": 5
+      },
       "scale": 1,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_path": 1e-1,
+      "uv_scale_street": {
+        "path": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 5,

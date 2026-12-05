@@ -60,10 +60,12 @@
             "ocean_ground": "none",
             "undefined": "none"
           },
-          "street_materials": "surface_base_tarmac",
-          "taxiway_materials": "surface_base_tarmac",
-          "runway_materials": "surface_base_tarmac",
-          "runway_displaced_threshold_materials": "surface_base_tarmac",
+          "street_materials": {
+            "street": "surface_base_tarmac",
+            "taxiway": "surface_base_tarmac",
+            "runway": "surface_base_tarmac",
+            "runway_displaced_threshold": "surface_base_tarmac"
+          },
           "grass_dirt_texture": "#black",
           "# street_dirt_texture": "#Asphalt016_Dirt",
           "alpha_textures": {
@@ -224,7 +226,9 @@
             "Leaf018_2",
             "Leaf018_2_Red",
             "Paper(p:0.1)"],
-          "default_street_width": 14,
+          "default_street_width": {
+            "street": 14
+          },
           "waysides_vertex": [
             {
               "min_dist": 4.5,
@@ -260,10 +264,12 @@
           "grass_foliagemap_period": 38.4,
           "uv_scale_terrain": 3e-1,
           "uv_period_terrain": 128,
-          "uv_scale_street": 1e-1,
-          "uv_scale_taxiway": 1e-1,
-          "uv_scale_runway": 1e-1,
-          "uv_scale_runway_displaced_threshold": 1e-1,
+          "uv_scale_street": {
+            "street": 1e-1,
+            "taxiway": 1e-1,
+            "runway": 1e-1,
+            "runway_displaced_threshold": 1e-1
+          },
           "uv_scale_facade": 2.5e-1,
           "uv_scale_ceiling": 1e-1,
           "uv_scale_barrier_wall": 1e0,

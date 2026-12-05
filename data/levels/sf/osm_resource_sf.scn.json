@@ -42,17 +42,20 @@
         "ocean_ground": "none",
         "undefined": "none"
       },
-      "street_materials": "surface_base_tarmac",
-      "path_materials": "surface_base_tarmac",
-      "wall_materials": "surface_base_stone",
+      "street_materials": {
+        "street": "surface_base_tarmac",
+        "path": "surface_base_tarmac",
+        "wall": "surface_base_stone"
+      },
       "street_dirt_texture": "#Asphalt016_Dirt",
       "crossing_textures": {
         "street": ["#concrete1_2K_wh"],
         "path": ["#concrete1_2K_wh"]
       },
-      "street_textures": [
-        {"lanes": 1, "textures": ["#concrete1_2K_wh_street"]}
-      ],
+      "street_textures": {
+        "street": [
+          {"lanes": 1, "textures": ["#concrete1_2K_wh_street"]}]
+      },
       "path_texture": "#concrete1_2K_wh_street",
       "window_reflection_map": "#window",
       "curb_textures": {
@@ -216,12 +219,16 @@
         "Leaf018_2_Red",
         "Paper(p:0.3)"
       ],
-      "default_street_width": 12,
+      "default_street_width": {
+        "street": 12
+      },
       "scale": 1,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_street": 1e-1,
-      "uv_scale_path": 1e-1,
+      "uv_scale_street": { 
+        "street": 1e-1,
+        "path": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 5,

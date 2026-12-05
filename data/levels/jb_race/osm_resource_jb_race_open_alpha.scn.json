@@ -44,10 +44,13 @@
         "street_hole": "none",
         "building_hole": "none",
         "ocean_ground": "none",
-        "undefined": "none"},
-      "street_materials": "surface_base_tarmac",
-      "path_materials": "surface_base_gravel",
-      "wall_materials": "surface_base_stone",
+        "undefined": "none"
+      },
+      "street_materials": {
+        "street": "surface_base_tarmac",
+        "path": "surface_base_gravel",
+        "wall": "surface_base_stone"
+      },
       "# grass_dirt_texture": "#Ground025",
       "# flowers_dirt_texture": "#Ground025",
       "# trees_dirt_texture": "#Ground025",
@@ -69,10 +72,12 @@
         "street": ["#Road007_No_Lines"],
         "path": ["#Gravel010_Detail"]
       },
-      "street_textures": [
-        {"lanes": 1, "textures": ["#Road007_Alpha"]}],
-      "path_textures": [
-        {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Gravel010_Detail"]}],
+      "street_textures": {
+        "street": [
+          {"lanes": 1, "textures": ["#Road007_Alpha"]}],
+        "path": [
+          {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Gravel010_Detail"]}]
+      },
       "window_reflection_map": "#window",
       "wall_textures": [
         {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}],
@@ -230,14 +235,18 @@
           "resources": [
             "Stone_model_tex_small(p:0.2)(hitbox:box_02_1_02_hitbox)",
             "desert_rock01_small(p:0.2)(hitbox:box_02_1_02_hitbox)"]}],
-      "default_street_width": 10,
+      "default_street_width": {
+        "street": 10
+      },
       "scale": 1,
       "grass_foliagemap_period": 38.4,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_street": 1e-1,
-      "uv_scale_path": 0.00625,
-      "uv_scale_wall": 1e-1,
+      "uv_scale_street": { 
+        "street": 1e-1,
+        "path": 0.00625,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,

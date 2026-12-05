@@ -34,9 +34,12 @@
         "street_hole": "none",
         "building_hole": "none",
         "ocean_ground": "none",
-        "undefined": "none"},
-      "path_materials": "surface_base_gravel",
-      "wall_materials": "surface_base_stone",
+        "undefined": "none"
+      },
+      "street_materials": {
+        "path": "surface_base_gravel",
+        "wall": "surface_base_stone"
+      },
       "grass_dirt_texture": "#Ground025",
       "path_alpha_textures": [
         "#PlusDetail",
@@ -71,12 +74,16 @@
           }
         }],
       "roof_texture": "#RoofingTiles002Red",
-      "default_street_width": 5,
+      "default_street_width": {
+        "street": 5
+      },
       "scale": 1,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 512,
-      "uv_scale_path": 1e-1,
-      "uv_scale_wall": 1e-1,
+      "uv_scale_street": {
+        "path": 1e-1,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 5,
