@@ -225,9 +225,15 @@
         "vegetation2.3(hitbox:box_02_1_02_hitbox)",
         "vegetation2.4(hitbox:box_02_1_02_hitbox)",
         "vegetation2.5(hitbox:box_02_1_02_hitbox)"],
-      "aeroway_navigation_aid_resource_names": [
-        "airport_navigation_aid_with_blob"
+      "generic_aeroway_navigation_aid_resource_names": [
+        "orange_airport_navigation_aid_with_blob"
       ],
+      "colored_aeroway_navigation_aid_resource_names": {
+        "green": ["green_airport_navigation_aid_with_blob"],
+        "red": ["red_airport_navigation_aid_with_blob"],
+        "white": ["white_airport_navigation_aid_with_blob"],
+        "yellow": ["yellow_airport_navigation_aid_with_blob"]
+      },
       "near_grass_resource_names": [
         "bflower2(p:0.1)(min_bdry:1)",
         "grass_tbdpec3r_Ground037_Sl_low(min_bdry:1)",

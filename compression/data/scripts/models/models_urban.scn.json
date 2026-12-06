@@ -114,81 +114,106 @@
         }
       },
       {
-        "call": "obj_resource",
-        "arguments": {
-          "name": "airport_navigation_aid",
-          "filename": "file://models/gre42/airport_navigation_aid/airport_navigation_aid.$mesh",
-          "config": {
-            "position": [0, 0, 0],
-            "rotation": [0, 180, 0],
-            "scale": [1.2, 1.2, 1.2],
-            "center_distances": [0, 501],
-            "blend_mode": "off",
-            "alpha_distances": [0, 0, "inf", "inf"],
-            "occluded_pass": "lightmap_black_global_static",
-            "occluder_pass": "lightmap_black_local_instances",
-            "aggregate_mode": "instances_sorted",
-            "transformation_mode": "position_yangle",
-            "triangle_tangent_error_behavior": "zero",
-            "emissive_factor": "%default_emissive_factor",
-            "ambient_factor": "%default_ambient_factor",
-            "diffuse_factor": "%default_diffuse_factor",
-            "specular_factor": "%default_specular_factor",
-            "shading": {
-              "fog_distances": "%fog_distances",
-              "fog_ambient": "%fog_ambient",
-              "fresnel": {
-                "min": 0,
-                "max": 0.4,
-                "exponent": 4,
-                "ambient": [1, 1, 1]
+        "declare_macro": "_create_airport_navigation_aid_resource",
+        "content": [
+          {
+            "call": "obj_resource",
+            "arguments": {
+              "name": "$name-_airport_navigation_aid",
+              "filename": "file://models/gre42/airport_navigation_aid/airport_navigation_aid.$mesh",
+              "config": {
+                "position": [0, 0, 0],
+                "rotation": [0, 0, 0],
+                "scale": [1, 1, 1],
+                "center_distances": [0, 501],
+                "blend_mode": "off",
+                "alpha_distances": [0, 0, "inf", "inf"],
+                "occluded_pass": "lightmap_black_global_static",
+                "occluder_pass": "lightmap_black_local_instances",
+                "aggregate_mode": "instances_sorted",
+                "transformation_mode": "position_yangle",
+                "triangle_tangent_error_behavior": "zero",
+                "emissive_factor": "%color",
+                "ambient_factor": "%color",
+                "diffuse_factor": "%color",
+                "specular_factor": [1, 1, 1],
+                "shading": {
+                  "fog_distances": "%fog_distances",
+                  "fog_ambient": "%fog_ambient",
+                  "fresnel": {
+                    "min": 0,
+                    "max": 0.4,
+                    "exponent": 4,
+                    "ambient": [1, 1, 1]
+                  }
+                },
+                "physics_material": "attr_visible"
               }
-            },
-            "physics_material": "attr_visible"
+            }
+          },
+          {
+            "call": "obj_resource",
+            "arguments": {
+              "name": "$name-_airport_navigation_aid_d5",
+              "filename": "file://models/gre42/airport_navigation_aid/airport_navigation_aid.$mesh",
+              "config": {
+                "position": [0, 0, 0],
+                "rotation": [0, 0, 0],
+                "scale": [1, 1, 1],
+                "center_distances": [501, "inf"],
+                "blend_mode": "off",
+                "alpha_distances": [0, 0, "inf", "inf"],
+                "occluded_pass": "lightmap_black_global_static",
+                "occluder_pass": "lightmap_black_local_instances",
+                "aggregate_mode": "instances_sorted",
+                "transformation_mode": "position_yangle",
+                "triangle_tangent_error_behavior": "zero",
+                "emissive_factor": "%color",
+                "ambient_factor": "%color",
+                "diffuse_factor": "%color",
+                "specular_factor": [1, 1, 1],
+                "shading": {
+                  "fog_distances": "%fog_distances",
+                  "fog_ambient": "%fog_ambient",
+                  "fresnel": {
+                    "min": 0,
+                    "max": 0.4,
+                    "exponent": 4,
+                    "ambient": [1, 1, 1]
+                  }
+                },
+                "physics_material": "attr_visible"
+              }
+            }
+          },
+          {
+            "call": "compound_resource",
+            "arguments": {
+              "source_names": ["street_light_blob", "$name-_airport_navigation_aid", "$name-_airport_navigation_aid_d5"],
+              "dest_name": "$name-_airport_navigation_aid_with_blob"
+            }
           }
-        }
+        ]
       },
       {
-        "call": "obj_resource",
-        "arguments": {
-          "name": "airport_navigation_aid_d5",
-          "filename": "file://models/gre42/airport_navigation_aid/airport_navigation_aid.$mesh",
-          "config": {
-            "position": [0, 0, 0],
-            "rotation": [0, 180, 0],
-            "scale": [1.2, 1.2, 1.2],
-            "center_distances": [501, "inf"],
-            "blend_mode": "off",
-            "alpha_distances": [0, 0, "inf", "inf"],
-            "occluded_pass": "lightmap_black_global_static",
-            "occluder_pass": "lightmap_black_local_instances",
-            "aggregate_mode": "instances_sorted",
-            "transformation_mode": "position_yangle",
-            "triangle_tangent_error_behavior": "zero",
-            "emissive_factor": "%default_emissive_factor",
-            "ambient_factor": "%default_ambient_factor",
-            "diffuse_factor": "%default_diffuse_factor",
-            "specular_factor": "%default_specular_factor",
-            "shading": {
-              "fog_distances": "%fog_distances",
-              "fog_ambient": "%fog_ambient",
-              "fresnel": {
-                "min": 0,
-                "max": 0.4,
-                "exponent": 4,
-                "ambient": [1, 1, 1]
-              }
-            },
-            "physics_material": "attr_visible"
-          }
-        }
+        "playback": "_create_airport_navigation_aid_resource",
+        "let": { "name": "green", "color": [0, 1, 0] }
       },
       {
-        "call": "compound_resource",
-        "arguments": {
-          "source_names": ["street_light_blob", "airport_navigation_aid", "airport_navigation_aid_d5"],
-          "dest_name": "airport_navigation_aid_with_blob"
-        }
+        "playback": "_create_airport_navigation_aid_resource",
+        "let": { "name": "orange", "color": [1, 0.65, 0] }
+      },
+      {
+        "playback": "_create_airport_navigation_aid_resource",
+        "let": { "name": "red", "color": [1, 0, 0] }
+      },
+      {
+        "playback": "_create_airport_navigation_aid_resource",
+        "let": { "name": "white", "color": [0.7, 0.7, 0.7] }
+      },
+      {
+        "playback": "_create_airport_navigation_aid_resource",
+        "let": { "name": "yellow", "color": [0.8, 0.8, 0] }
       },
       {
         "call": "obj_resource",
