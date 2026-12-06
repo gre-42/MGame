@@ -174,14 +174,14 @@
     }
   },
   {
-    "exclude": "%true",
+    "exclude": "%if_android",
     "call": "add_texture_descriptor",
     "arguments": {
       "name": "Road007_Bright_No_Lines",
-      "color": "file://textures/cc0textures/Road007_2K_Color_Bright_No_Lines.jpg",
+      "color": "file://textures/cc0textures/Road007_2K_Color_No_Lines.tiles.json",
       "normal": "file://textures/cc0textures/Road007_2K_NormalGL.tiles.json",
       "color_mode": "rgb",
-      "lighten": [-0.2, -0.2, -0.2],
+      "mean_color": [0.75, 0.71, 0.69],
       "anisotropic_filtering_level": 16
     }
   },
@@ -203,6 +203,17 @@
       "color": "file://textures/cc0textures/Road007_2K_Color_No_Lines.tiles.json",
       "normal": "file://textures/cc0textures/Road007_2K_NormalGL.tiles.json",
       "color_mode": "rgb",
+      "anisotropic_filtering_level": 16
+    }
+  },
+  {
+    "call": "add_texture_descriptor",
+    "arguments": {
+      "name": "Road007_No_Lines_Bright",
+      "color": "file://textures/cc0textures/Road007_2K_Color_No_Lines.tiles.json",
+      "normal": "file://textures/cc0textures/Road007_2K_NormalGL.tiles.json",
+      "color_mode": "rgb",
+      "lighten": [0.5, 0.5, 0.5],
       "anisotropic_filtering_level": 16
     }
   },

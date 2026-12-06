@@ -1,0 +1,177 @@
+[
+  {
+    "declare_macro": "load_A319_part",
+    "content": {
+      "call": "obj_resource",
+      "arguments": {
+        "name": "%name",
+        "filename": "file://models/sketchfab.com/A319/$subdir/$filename.$mesh",
+        "config": {
+          "position": [0, 0, 0],
+          "rotation": [0, 180, 0],
+          "scale": [1, 1, 1],
+          "center_distances": ["%dist_min", "%dist_max"],
+          "blend_mode": "continuous",
+          "alpha_distances": [0, 0, "inf", "inf"],
+          "cull_faces_alpha": false,
+          "occluded_pass": "lightmap_black_global_and_local",
+          "occluder_pass": "%occluder_pass",
+          "aggregate_mode": "none",
+          "transformation_mode": "all",
+          "triangle_tangent_error_behavior": "zero",
+          "emissive_factor": "%default_emissive_factor",
+          "ambient_factor": "%default_ambient_factor",
+          "diffuse_factor": "%default_diffuse_factor",
+          "specular_factor": "%default_specular_factor",
+          "shading": {
+            "fog_distances": "%fog_distances",
+            "fog_ambient": "%fog_ambient",
+            "fresnel": {
+              "min": 0,
+              "max": 0.4,
+              "exponent": 4,
+              "ambient": [1, 1, 1]
+            }
+          },
+          "rectangle_triangulation_mode": "%rectangle_triangulation_mode",
+          "dynamically_lighted": true,
+          "physics_material": "%physics_material"
+        }
+      }
+    }
+  },
+  {
+    "declare_macro": "load_A319_hitbox_part",
+    "content": [
+      {
+        "playback": "load_A319_part",
+        "arguments": {
+          "name": "%name",
+          "filename": "%name",
+          "subdir": "hitbox",
+          "dist_min": 0,
+          "dist_max": "inf",
+          "occluder_pass": "none",
+          "rectangle_triangulation_mode": "%hitbox_massbox_triangulation",
+          "physics_material": "%hitbox_massbox_material"
+        }
+      },
+      {"comment": {"call": "gen_triangle_rays", "arguments": {"name": "%name", "npoints": 5, "lengths": [0.7, 0.7, 0.7], "delete_triangles": false}}}
+    ]
+  },
+  {"playback": "load_A319_hitbox_part", "arguments": {"name": "A319_hitbox_wings_front"}},
+  {"playback": "load_A319_hitbox_part", "arguments": {"name": "A319_hitbox_mid"}},
+  {"playback": "load_A319_hitbox_part", "arguments": {"name": "A319_hitbox_rudder"}},
+  {
+    "call": "add_swept_sphere_aabb",
+    "arguments": {
+      "name": "A319_rear_wings",
+      "min": [-6.77, 0.2, 13.299],
+      "max": [ 6.77, 2.2, 17.989],
+      "radius": 0.5,
+      "physics_material": "obj_distancebox|attr_convex|surface_base_metal"
+    }
+  },
+  {
+    "call": "add_swept_sphere_aabb",
+    "arguments": {
+      "name": "A319_center_wings",
+      "min": [-17.2, -1.1, -2.8],
+      "max": [ 17.2,  0.9,  5.2],
+      "radius": 0.5,
+      "physics_material": "obj_distancebox|attr_convex|surface_base_metal"
+    }
+  },
+  {
+    "call": "add_swept_sphere_aabb",
+    "arguments": {
+      "name": "A319_body",
+      "min": [-2.87, -1.58, -15.1],
+      "max": [ 2.53,  2.42,  18.9],
+      "radius": 0.5,
+      "physics_material": "obj_distancebox|attr_convex|surface_base_metal"
+    }
+  },
+  {
+    "comment": {
+      "playback": "load_A319_part",
+      "arguments": {
+        "name": "A319_distancebox",
+        "filename": "A319_distancebox",
+        "subdir": "hitbox",
+        "dist_min": 0,
+        "dist_max": "inf",
+        "occluder_pass": "none",
+        "rectangle_triangulation_mode": "disabled",
+        "physics_material": "attr_collide|obj_distancebox|attr_convex"
+      }
+    }
+  },
+  {
+    "call": "compound_resource",
+    "arguments": {
+      "source_names": [
+        "A319_rear_wings",
+        "A319_center_wings",
+        "A319_body"
+      ],
+      "dest_name": "A319_distancebox"
+    }
+  },
+  {
+    "call": "obj_resource",
+    "arguments": {
+      "name": "A319_tirelines",
+      "filename": "file://models/primitives/empty.obj",
+      "config": {
+        "position": [0, 0, 0],
+        "rotation": [0, 0, 0],
+        "scale": [1, 1, 1],
+        "center_distances": [0, 501],
+        "blend_mode": "off",
+        "alpha_distances": [0, 0, "inf", "inf"],
+        "occluded_pass": "none",
+        "occluder_pass": "none",
+        "aggregate_mode": "none",
+        "transformation_mode": "all",
+        "physics_material": "attr_collide|obj_tire_line|surface_base_tire"
+      }
+    }
+  },
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [-0.7, -1.2, -2.35], "to": [-0.7, -3.5, -2.35]}}, {"comment": "left front"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [ 0.7, -1.2, -2.35], "to": [ 0.7, -3.5, -2.35]}}, {"comment": "right front"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [-0.7, -1.2,  2.20], "to": [-0.7, -3.5,  2.20]}}, {"comment": "left rear"},
+  {"call": "gen_ray", "arguments": {"name": "A319_tirelines", "from": [ 0.7, -1.2,  2.20], "to": [ 0.7, -3.5,  2.20]}}, {"comment": "right rear"},
+  {
+    "call": "compound_resource",
+    "arguments": {
+      "source_names": [
+        "A319_hitbox_wings_front",
+        "A319_hitbox_mid",
+        "A319_hitbox_rudder",
+        "A319_distancebox",
+        "A319_tirelines"
+      ],
+      "dest_name": "A319_hitboxes"
+    }
+  },
+  {
+    "declare_macro": "load_A319",
+    "content": {
+      "playback": "load_A319_part",
+      "arguments": {
+        "name": "A319_mv$decimate",
+        "filename": "A319$decimate",
+        "subdir": "obj",
+        "dist_min": "%dist_min",
+        "dist_max": "%dist_max",
+        "occluder_pass": "%occluder_pass",
+        "rectangle_triangulation_mode": "delaunay",
+        "physics_material": "attr_visible"
+      }
+    }
+  },
+  {"playback": "load_A319", "arguments": {"dist_min": 0  , "dist_max": 100  , "occluder_pass": "none",                    "decimate": ""}},
+  {"playback": "load_A319", "arguments": {"dist_min": 0  , "dist_max": 100  , "occluder_pass": "none",                    "decimate": "_d3"}},
+  {"playback": "load_A319", "arguments": {"dist_min": 100, "dist_max": "inf", "occluder_pass": "lightmap_black_movables", "decimate": "_d1"}}
+]

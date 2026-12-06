@@ -5,13 +5,15 @@ ostype != uname
 
 COMPRESS_SOURCE_DATA_DIRS ?= data;compression/data_extra
 COMPRESS_FLAGS ?=
-COMPRESS_CONFIGS ?= $(shell echo "                                                    \
-compression/dest/compressed=compression/src/compression.json;                         \
-compression/dest/compressed=compression/src/transition/compression.arena.json;        \
-compression/dest/compressed=compression/src/transition/compression.arena_humans.json; \
-compression/dest/compressed=compression/src/transition/compression.nyc.json;          \
-compression/dest/compressed=compression/src/transition/compression.nyc_td0.json;      \
-compression/dest/compressed=compression/src/transition/compression.race_track0.json;  \
+COMPRESS_CONFIGS ?= $(shell echo "                                                            \
+compression/dest/compressed=compression/src/compression.json;                                 \
+compression/dest/compressed=compression/src/transition/compression.arena_humans.json;         \
+compression/dest/compressed=compression/src/transition/compression.arena.json;                \
+compression/dest/compressed=compression/src/transition/compression.jfk_i11l_airport.json;     \
+compression/dest/compressed=compression/src/transition/compression.jfk_i11l_airport_td0.json; \
+compression/dest/compressed=compression/src/transition/compression.nyc.json;                  \
+compression/dest/compressed=compression/src/transition/compression.nyc_td0.json;              \
+compression/dest/compressed=compression/src/transition/compression.race_track0.json;          \
 compression/dest/compressed.extended=compression/src/compression.extended.json" | sed "s/ //g")
 
 BUILD_TARGET ?= build

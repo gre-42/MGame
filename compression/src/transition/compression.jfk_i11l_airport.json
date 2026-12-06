@@ -1,0 +1,13 @@
+[
+  { "path": "levels/jfk_i11l_airport/map_jfk_i11l_airport.osm", "gzip": {} },
+  { "path": "levels/jfk_i11l_airport/osm_resource_jfk_i11l_airport.scn.json", "copy": {} },
+  {
+    "path": "levels/jfk_i11l_airport/heightmap.png",
+    "resize": {
+      "size": [512, 512],
+      "periodic": false,
+      "file_extension": ".png",
+      "nearest_neighbor": true
+    }
+  }
+]

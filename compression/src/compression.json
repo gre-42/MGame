@@ -1008,6 +1008,8 @@
   { "path": "models/road/parking_edge.plain-plain.obj", "gzip": {} },
   { "path": "models/gre42", "glob": "\\.(obj|mtl)$", "gzip": {} },
   { "path": "models/gre42", "glob": "\\.png$", "copy": {} },
+  { "path": "models/sketchfab.com/A319", "glob": "\\.(obj|mtl)$", "gzip": {} },
+  { "path": "models/sketchfab.com/A319/obj/faib_a319_cfm_t_0.jpeg", "resize": { "size": [512, 512], "periodic": false } },
   { "path": "models/TransparentBox/tbox.obj", "gzip": {} },
   { "path": "models/opengameart/Stone_model_tex/stone.obj", "gzip": {} },
   { "path": "models/opengameart/Stone_model_tex/stone_d1.obj", "gzip": {} },

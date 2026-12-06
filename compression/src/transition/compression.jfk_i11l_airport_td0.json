@@ -1,0 +1,12 @@
+[
+  { "path": "levels/jfk_i11l_airport_td0/map_jfk_i11l_airport_td0.osm", "gzip": {} },
+  { "path": "levels/jfk_i11l_airport_td0/create_spectator_cameras_jfk_i11l_airport_td0.scn.json", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_td0/icon.png", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_td0/manifest_jfk_i11l_airport_td0.json", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_td0/map_jfk_i11l_airport_td0.osm", "gzip": {} },
+  { "path": "levels/jfk_i11l_airport_td0/players.json", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_td0/preload", "glob": "\\.json$", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_td0/scene_jfk_i11l_airport_td0.scn.json", "sed": { "substitute": [
+    ["map_jfk_i11l_airport.osm", "map_jfk_i11l_airport.osm.gz"],
+    ["map_jfk_i11l_airport_td0.osm", "map_jfk_i11l_airport_td0.osm.gz"]] } }
+]
