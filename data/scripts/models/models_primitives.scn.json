@@ -1,5 +1,5 @@
 [
-    {
+  {
     "exclude": ["%if_android"],
     "call": "obj_resource",
     "arguments": {
@@ -24,7 +24,7 @@
           "fog_distances": "%fog_distances",
           "fog_ambient": "%fog_ambient"
         },
-        "physics_material": "obj_chassis|attr_collide|attr_convex"
+        "physics_material": "attr_visible|obj_chassis|attr_collide|attr_convex"
       }
     }
   }

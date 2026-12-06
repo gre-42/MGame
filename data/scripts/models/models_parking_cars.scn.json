@@ -1,0 +1,31 @@
+[
+  {
+    "exclude": ["%if_android"],
+    "call": "obj_resource",
+    "arguments": {
+      "name": "parking_car",
+      "filename": "file://models/primitives/box.$mesh",
+      "config": {
+        "position": [0, 0, 0],
+        "rotation": [0, 0, 0],
+        "scale": [0.85, 0.75, 2],
+        "center_distances": [0, "inf"],
+        "blend_mode": "off",
+        "alpha_distances": [0, 0, "inf", "inf"],
+        "occluded_pass": "none",
+        "occluder_pass": "none",
+        "aggregate_mode": "instances_sorted",
+        "transformation_mode": "position_yangle",
+        "emissive_factor": "%default_emissive_factor",
+        "ambient_factor": "%default_ambient_factor",
+        "diffuse_factor": "%default_diffuse_factor",
+        "specular_factor": "%default_specular_factor",
+        "shading": {
+          "fog_distances": "%fog_distances",
+          "fog_ambient": "%fog_ambient"
+        },
+        "physics_material": "attr_visible|obj_chassis|attr_collide|attr_convex"
+      }
+    }
+  }
+]
