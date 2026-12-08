@@ -1020,6 +1020,34 @@
           "name": "A319",
           "aggregate_mode": "instances_sorted"
         }
+      },
+      {
+        "call": "invisible_resource",
+        "arguments": {
+          "name": "green_airport_navigation_aid_with_blob",
+          "aggregate_mode": "instances_sorted"
+        }
+      },
+      {
+        "call": "invisible_resource",
+        "arguments": {
+          "name": "orange_airport_navigation_aid_with_blob",
+          "aggregate_mode": "instances_sorted"
+        }
+      },
+      {
+        "call": "invisible_resource",
+        "arguments": {
+          "name": "white_airport_navigation_aid_with_blob",
+          "aggregate_mode": "instances_sorted"
+        }
+      },
+      {
+        "call": "invisible_resource",
+        "arguments": {
+          "name": "yellow_airport_navigation_aid_with_blob",
+          "aggregate_mode": "instances_sorted"
+        }
       }
     ]
   },
