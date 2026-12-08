@@ -23,7 +23,8 @@
     "spawn_y_offset": 0.7,
     "waypoint_dy": 1.2,
     "door_distance": 3,
-    "max_tire_angle": 30
+    "max_tire_angle": 30,
+    "max_tick_velocity": "V240"
   },
   "required": {
     "fixed": "(%flavor == 'extended')",
