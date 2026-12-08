@@ -47,7 +47,7 @@
       "street_textures": {
         "street": [
           {"lanes": 1, "textures": ["#Road007_Broad_White_1_Lane_near", "#Road007_Broad_White_1_Lane_far"]}],
-        "wall_textures": [
+        "wall": [
           {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}]
       },
       "path_texture": "#Gravel010",
@@ -113,8 +113,10 @@
       "scale": 1,
       "triangulation_scale": 1e-3,
       "uv_scale_terrain": 1e-1,
-      "uv_scale_street": 1e-1,
-      "uv_scale_wall": 1e-1,
+      "uv_scale_street": {
+        "street": 1e-1,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,

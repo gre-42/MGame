@@ -76,11 +76,11 @@
         "street": [
           {"lanes": 1, "textures": ["#Road007_Alpha"]}],
         "path": [
-          {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Gravel010_Detail"]}]
+          {"lanes": 1, "textures": ["#Way_Wheels_7_Detail_Base", "#Gravel010_Detail"]}],
+        "wall_": [
+          {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}]
       },
       "window_reflection_map": "#window",
-      "wall_textures": [
-        {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}],
       "socle_textures": [
         {
           "textures": ["#Bricks058_Base", "#concrete1_2K_wh_Detail"],

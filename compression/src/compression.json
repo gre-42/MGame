@@ -1122,5 +1122,15 @@
   { "path": "textures/proctree/bark.jpg", "resize": { "size": [128, 256], "periodic": false } },
   { "path": "textures/proctree/twig_g.png", "resize": { "size": [256, 256], "periodic": false } },
   { "path": "textures/pointer.png", "copy": {} },
-  { "path": "levels/main/main.scn.json", "copy": {} }
+  { "path": "levels/main/main.scn.json", "copy": {} },
+  { "path": "driving_modes", "glob": "\\.json", "copy": {} },
+  { "path": "engine_audio", "glob": "\\.json", "copy": {} },
+  { "path": "fonts", "glob": "\\.ttf", "copy": {} },
+  { "path": "game_modes", "glob": "\\.json", "copy": {} },
+  { "path": "key_configurations", "glob": "\\.json", "copy": {} },
+  { "path": "languages", "glob": "\\.json", "copy": {} },
+  { "path": "race_restrictions", "glob": "\\.json", "copy": {} },
+  { "path": "ticks", "glob": "\\.json", "copy": {} },
+  { "path": "time_of_day", "glob": "\\.json", "copy": {} },
+  { "path": "translations", "glob": "\\.json", "copy": {} }
 ]

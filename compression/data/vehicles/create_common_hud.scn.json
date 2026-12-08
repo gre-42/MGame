@@ -138,10 +138,10 @@
           "tick_radius": "tick_radius",
           "pointer_width": "pointer_width",
           "pointer_length": "pointer_length",
-          "minimum_value": 0,
-          "maximum_value": 250,
-          "blank_angle": 60,
-          "ticks": ["'0'", "'30'", "'60'", "'90'", "'120'", "'150'", "'180'", "'210'", "'240'"]
+          "minimum_value": "%%ticks/$max_tick_velocity/minimum_value",
+          "maximum_value": "%%ticks/$max_tick_velocity/maximum_value",
+          "blank_angle": "%%ticks/$max_tick_velocity/blank_angle",
+          "ticks": "%%ticks/$max_tick_velocity/ticks"
         },
         "focus_mask": "always"
       }

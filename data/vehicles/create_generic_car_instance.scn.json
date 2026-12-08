@@ -449,8 +449,15 @@
               "engine_name": "%%vehicles/$asset_id/front_engine"
             }
           },
-          { "playback": "create_speed_hud" },
-          { "playback": "create_common_hud" }
+          {
+            "playback": "create_speed_hud",
+            "let": {
+              "max_tick_velocity": "%%vehicles/$asset_id/max_tick_velocity"
+            }
+          },
+          {
+            "playback": "create_common_hud"
+          }
         ]
       }
     ]

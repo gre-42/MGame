@@ -49,10 +49,12 @@
       "crossing_textures": {
         "path": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]
       },
-      "path_textures": [{
-        "lanes": 1, "textures": ["#Road007_2_Lanes_Detail_Base", "#Gravel010_Detail"]}],
-      "wall_textures": [
-        {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}],
+      "street_textures": {
+        "path": [{
+          "lanes": 1, "textures": ["#Road007_2_Lanes_Detail_Base", "#Gravel010_Detail"]}],
+        "wall": [
+          {"lanes": 1, "textures": ["#PavingStones046"], "uvx": 0.15}]
+      },
       "ceiling_texture": "#Asphalt015",
       "barrier_styles": [
         {

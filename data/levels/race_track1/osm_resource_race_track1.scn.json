@@ -112,8 +112,10 @@
       },
       "scale": 1,
       "uv_scale_terrain": 1e-1,
-      "uv_scale_street": 1e-1,
-      "uv_scale_wall": 1e-1,
+      "uv_scale_street": {
+        "street": 1e-1,
+        "wall": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,
