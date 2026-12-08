@@ -1038,6 +1038,13 @@
       {
         "call": "invisible_resource",
         "arguments": {
+          "name": "red_airport_navigation_aid_with_blob",
+          "aggregate_mode": "instances_sorted"
+        }
+      },
+      {
+        "call": "invisible_resource",
+        "arguments": {
           "name": "white_airport_navigation_aid_with_blob",
           "aggregate_mode": "instances_sorted"
         }
