@@ -61,11 +61,18 @@
       "# flowers_dirt_texture": "#Ground025",
       "# trees_dirt_texture": "#Ground025",
       "street_dirt_texture": "#Asphalt016_Dirt",
-      "path_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend_Narrow_Wet",
-        "#Ramp_Narrow_Wet"
-      ],
+      "alpha_textures": {
+        "street": [
+          "#PlusDetail",
+          "#TimesBlend_Narrow_Wet",
+          "#Ramp_Narrow_Wet"
+        ],
+        "path": [
+          "#PlusDetail",
+          "#TimesBlend_Narrow_Wet",
+          "#Ramp_Narrow_Wet"
+        ]
+      },
       "path_mud_textures": [
         "#Ground038_dark27_Detail"],
       "path_mud_alpha_textures": [
@@ -74,13 +81,6 @@
         "#Ramp_Mud"
       ],
       "path_mudmap": "file://textures/Way_Alpha/Way_Alpha_Long_Grf.png",
-      "alpha_textures": {
-        "street": [
-          "#PlusDetail",
-          "#TimesBlend_Narrow_Wet",
-          "#Ramp_Narrow_Wet"
-        ]
-      },
       "street_mud_textures": ["#Road007_Alpha_ScaledY8"],
       "crossing_textures": {
         "street": ["#Road007_No_Lines"],

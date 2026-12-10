@@ -41,11 +41,13 @@
         "street": "surface_base_snow",
         "path": "surface_base_snow"
       },
-      "path_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend5",
-        "#Ramp5"
-      ],
+      "alpha_textures": {
+        "path": [
+          "#PlusDetail",
+          "#TimesBlend5",
+          "#Ramp5"
+        ]
+      },
       "crossing_textures": {
         "path": ["#Ground029_Crossing_Snow"]
       },

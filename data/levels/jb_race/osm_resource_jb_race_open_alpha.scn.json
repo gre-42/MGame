@@ -55,11 +55,13 @@
       "# flowers_dirt_texture": "#Ground025",
       "# trees_dirt_texture": "#Ground025",
       "street_dirt_texture": "#Asphalt016_Dirt",
-      "path_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend5_Narrow",
-        "#Ramp5_Narrow"
-      ],
+      "alpha_textures": {
+        "path": [
+          "#PlusDetail",
+          "#TimesBlend5_Narrow",
+          "#Ramp5_Narrow"
+        ]
+      },
       "path_mud_textures": [
         "#Ground038_dark27_Detail"],
       "path_mud_alpha_textures": [
