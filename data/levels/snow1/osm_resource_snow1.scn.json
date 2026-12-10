@@ -49,8 +49,9 @@
       "crossing_textures": {
         "path": ["#Ground029_Crossing_Snow"]
       },
-      "path_textures": [
-        {"lanes": 1, "textures": ["#Way_Wheels_9_Detail_Base", "#Ground029_Detail_Snow"]}],
+      "street_textures": {
+        "path": [{"lanes": 1, "textures": ["#Way_Wheels_9_Detail_Base", "#Ground029_Detail_Snow"]}]
+      },
       "racing_line_texture": null,
       "racing_line_track": "file://$__DIR__/../canyon1/checkpoints2.m",
       "racing_line_playback": "file://$__APPDATA__/$loaded_level_id.checkpoints.m",

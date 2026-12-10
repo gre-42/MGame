@@ -347,7 +347,7 @@
   <node id='-138611' action='modify' visible='true' lat='49.10823943118' lon='10.07763682491' />
   <node id='-138612' action='modify' visible='true' lat='49.10815409782' lon='10.07796813888' />
   <node id='-138613' action='modify' visible='true' lat='49.10793365264' lon='10.07791925649' />
-  <node id='-138614' action='modify' visible='true' lat='49.10829276446' lon='10.07847054122' />
+  <node id='-138614' action='modify' visible='true' lat='49.10828629663' lon='10.07842882519' />
   <node id='-138615' action='modify' visible='true' lat='49.10819750524' lon='10.07840545806' />
   <node id='-138616' action='modify' visible='true' lat='49.1081025787' lon='10.0787933994' />
   <node id='-138617' action='modify' visible='true' lat='49.107861915' lon='10.07872734433' />
@@ -360,18 +360,9 @@
   <node id='-138642' action='modify' visible='true' lat='49.10716384978' lon='10.07851175918' />
   <node id='-138658' action='modify' visible='true' lat='49.10725972201' lon='10.07871955849' />
   <node id='-138675' action='modify' visible='true' lat='49.10769244029' lon='10.07906193258' />
-  <node id='-138684' action='modify' visible='true' lat='49.10799689551' lon='10.07903224697' />
   <node id='-138699' action='modify' visible='true' lat='49.10798653111' lon='10.07892142067' />
   <node id='-138707' action='modify' visible='true' lat='49.10793211796' lon='10.07884225903' />
-  <node id='-138717' action='modify' visible='true' lat='49.10809535722' lon='10.07899266615' />
-  <node id='-138723' action='modify' visible='true' lat='49.10836726979' lon='10.07862514375' />
-  <node id='-138731' action='modify' visible='true' lat='49.10830696618' lon='10.07877781676' />
-  <node id='-138743' action='modify' visible='true' lat='49.10845810921' lon='10.07815157371' />
-  <node id='-138752' action='modify' visible='true' lat='49.1083181909' lon='10.07860873219' />
-  <node id='-138770' action='modify' visible='true' lat='49.10827025583' lon='10.07835541494' />
-  <node id='-138779' action='modify' visible='true' lat='49.10821920554' lon='10.07831677417' />
   <node id='-138785' action='modify' visible='true' lat='49.10807851643' lon='10.07889173582' />
-  <node id='-138799' action='modify' visible='true' lat='49.10841665197' lon='10.07809418153' />
   <node id='-138804' action='modify' visible='true' lat='49.1083026444' lon='10.07817532221' />
   <node id='-138812' action='modify' visible='true' lat='49.10837778578' lon='10.07754796621' />
   <node id='-138819' action='modify' visible='true' lat='49.10841924305' lon='10.07741339142' />
@@ -410,7 +401,7 @@
   <node id='-139121' action='modify' visible='true' lat='49.1077999715' lon='10.0782861485' />
   <node id='-139125' action='modify' visible='true' lat='49.10788547807' lon='10.07814167851' />
   <node id='-139130' action='modify' visible='true' lat='49.10786215811' lon='10.07802095701' />
-  <node id='-139137' action='modify' visible='true' lat='49.10817179447' lon='10.0782089659' />
+  <node id='-139137' action='modify' visible='true' lat='49.1081448451' lon='10.0782089659' />
   <node id='-139142' action='modify' visible='true' lat='49.10808887948' lon='10.07818917549' />
   <node id='-139155' action='modify' visible='true' lat='49.1082041831' lon='10.07811397194' />
   <node id='-139163' action='modify' visible='true' lat='49.10811608598' lon='10.07786065469' />
@@ -538,7 +529,6 @@
     <nd ref='-139137' />
     <nd ref='-138508' />
     <nd ref='-138804' />
-    <nd ref='-138799' />
     <nd ref='-138509' />
     <nd ref='-138589' />
     <nd ref='-138824' />
@@ -597,19 +587,14 @@
     <nd ref='-138582' />
     <nd ref='-138580' />
     <nd ref='-138581' />
-    <nd ref='-138684' />
     <nd ref='-138516' />
-    <nd ref='-138717' />
     <nd ref='-138585' />
     <nd ref='-138583' />
     <nd ref='-138584' />
-    <nd ref='-138731' />
     <nd ref='-138517' />
-    <nd ref='-138723' />
     <nd ref='-138587' />
     <nd ref='-138586' />
     <nd ref='-138588' />
-    <nd ref='-138743' />
     <nd ref='-138509' />
     <tag k='highway' v='track' />
     <tag k='way_points' v='bidirectional' />
@@ -654,9 +639,7 @@
   </way>
   <way id='-105459' action='modify' visible='true'>
     <nd ref='-138508' />
-    <nd ref='-138770' />
     <nd ref='-138614' />
-    <nd ref='-138752' />
     <nd ref='-138517' />
     <tag k='highway' v='track' />
     <tag k='way_points' v='bidirectional' />
@@ -671,7 +654,6 @@
     <nd ref='-138616' />
     <nd ref='-138608' />
     <nd ref='-138615' />
-    <nd ref='-138779' />
     <nd ref='-138508' />
     <tag k='highway' v='track' />
     <tag k='way_points' v='bidirectional' />

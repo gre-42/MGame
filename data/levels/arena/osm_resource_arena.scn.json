@@ -41,16 +41,19 @@
         "path": "surface_base_gravel"
       },
       "grass_dirt_texture": "#Ground025",
-      "path_alpha_textures": [
-        "#PlusDetail",
-        "#TimesBlend5",
-        "#Ramp5"
-      ],
+      "alpha_textures": {
+        "path": [
+          "#PlusDetail",
+          "#TimesBlend5",
+          "#Ramp5"
+        ]
+      },
       "crossing_textures": {
         "path": ["#Road007_No_Lines_Detail_Base", "#Gravel010_Detail"]
       },
-      "path_textures": [{
-        "lanes": 1, "textures": ["#Road007_2_Lanes_Detail_Base", "#Gravel010_Detail"]}],
+      "street_textures": {
+        "path": [{"lanes": 1, "textures": ["#Road007_2_Lanes_Detail_Base", "#Gravel010_Detail"]}]
+      },
       "window_reflection_map": "#window",
       "socle_textures": [
         {
