@@ -30,14 +30,19 @@
       "osm_map_resource": "osm_resource_jfk_i11l_airport",
       "osm_insert": [
         {
-          "prefix": "n4_4_",
+          "prefix": "m4_4_",
           "osm": "file://$__DIR__/../nyc/map_nyc.osm",
           "transform": { "position": [-4000, 4000], "rotation": 0, "scale": 1 }
         },
         {
-          "prefix": "n4_0_",
+          "prefix": "m5_m2_",
           "osm": "file://$__DIR__/../nyc/map_nyc.osm",
-          "transform": { "position": [-5000, -1000], "rotation": 90, "scale": 1 }
+          "transform": { "position": [-5000, -2000], "rotation": 90, "scale": 1 }
+        },
+        {
+          "prefix": "m5_1_",
+          "osm": "file://$__DIR__/../nyc/map_nyc.osm",
+          "transform": { "position": [-5000, 1000], "rotation": 180, "scale": 1 }
         }
       ],
       "osm_layers": [
