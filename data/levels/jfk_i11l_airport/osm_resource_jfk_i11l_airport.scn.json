@@ -10,8 +10,9 @@
       "object_cluster_width": "%object_cluster_width",
       "name": "osm_map",
       "filenames": "%osm_layers",
+      "insert": "%osm_insert",
       "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
-      "heightmap": "file://$__DIR__/heightmap.png",
+      "heightmap": "%osm_heightmap",
       "heightmap_dilation": 5,
       "heightmap_extension": 100,
       "terrain_textures": {
@@ -157,7 +158,6 @@
           "facade": ["#wall_facade_plaster_white_Base", "#concrete1_2K_wh_Detail"],
           "material": "surface_base_stone",
           "min_height": 5,
-
           "interior": {
             "window_light_ambient": "glass_facade",
             "facade_edge_size": [0.5, 0.5],
@@ -311,6 +311,7 @@
         "motorway",
         "motorway_link",
         "primary",
+        "primary_link",
         "residential",
         "secondary",
         "service",
