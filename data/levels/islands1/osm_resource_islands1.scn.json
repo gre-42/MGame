@@ -10,6 +10,7 @@
       "content": {
         "call": "osm_resource",
         "arguments": {
+          "max_triangle_count": "%max_triangle_count",
           "sparse_triangle_cluster_width": "%sparse_triangle_cluster_width",
           "medium_triangle_cluster_width": "%medium_triangle_cluster_width",
           "dense_triangle_cluster_width": "%dense_triangle_cluster_width",
