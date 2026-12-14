@@ -80,6 +80,7 @@
           "size": ["inf", "inf", "inf"],
           "collidable_mode": "collide|move",
           "flags": "is_activated_avatar",
+          "waiting_for_initial_position": "%waiting_for_initial_position",
           "waypoint_dy": "%%vehicles/$asset_id/waypoint_dy",
           "name": "human$suffix",
           "asset_id": "%asset_id"

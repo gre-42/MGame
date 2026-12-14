@@ -452,16 +452,16 @@
   <node id='-137943' action='modify' visible='true' lat='49.11459733705' lon='10.08415841443'>
     <tag k='distance_to_way' v='6m' />
   </node>
-  <node id='-137944' action='modify' visible='true' lat='49.1144303302' lon='10.08412983812'>
+  <node id='-137944' action='modify' visible='true' lat='49.11446481192' lon='10.08412435062'>
     <tag k='distance_to_way' v='6m' />
   </node>
-  <node id='-137945' action='modify' visible='true' lat='49.11429928509' lon='10.08409126847'>
+  <node id='-137945' action='modify' visible='true' lat='49.11433951387' lon='10.08407261096'>
     <tag k='distance_to_way' v='6m' />
   </node>
-  <node id='-137946' action='modify' visible='true' lat='49.11423973399' lon='10.08399341127'>
+  <node id='-137946' action='modify' visible='true' lat='49.11425338306' lon='10.08397694876'>
     <tag k='distance_to_way' v='6m' />
   </node>
-  <node id='-137947' action='modify' visible='true' lat='49.11415745469' lon='10.08386630526'>
+  <node id='-137947' action='modify' visible='true' lat='49.11416679354' lon='10.08385642776'>
     <tag k='distance_to_way' v='6m' />
   </node>
   <node id='-137948' action='modify' visible='true' lat='49.1142182023' lon='10.08322699788' />
@@ -1597,7 +1597,7 @@
   <node id='-138621' action='modify' visible='true' lat='49.10192165182' lon='10.06825515997' />
   <node id='-138622' action='modify' visible='true' lat='49.10157069725' lon='10.06781646512' />
   <node id='-138623' action='modify' visible='true' lat='49.11402366494' lon='10.08384837947' />
-  <node id='-138624' action='modify' visible='true' lat='49.11399891988' lon='10.0840717259' />
+  <node id='-138624' action='modify' visible='true' lat='49.11392885089' lon='10.08404702251' />
   <node id='-138625' action='modify' visible='true' lat='49.11375430163' lon='10.08352738083' />
   <node id='-138626' action='modify' visible='true' lat='49.11354524443' lon='10.08327824981' />
   <node id='-138627' action='modify' visible='true' lat='49.11311118036' lon='10.08274004619' />
@@ -5624,6 +5624,9 @@
   <node id='-145049' action='modify' visible='true' lat='49.11721716467' lon='10.06356188662' />
   <node id='-145091' action='modify' visible='true' lat='49.11658708502' lon='10.06908505605' />
   <node id='-145110' action='modify' visible='true' lat='49.09660587035' lon='10.05213459478' />
+  <node id='-145116' action='modify' visible='true' lat='49.09500725476' lon='10.06343160595' />
+  <node id='-145161' action='modify' visible='true' lat='49.1141598242' lon='10.0839802082' />
+  <node id='-145173' action='modify' visible='true' lat='49.11410862012' lon='10.08411401823' />
   <node id='60502078' action='delete' timestamp='2014-02-14T06:19:19Z' uid='449569' user='Nautic' visible='true' version='4' changeset='20552914' lat='49.0908613' lon='10.0356534' />
   <node id='60502079' action='delete' timestamp='2014-02-14T06:19:19Z' uid='449569' user='Nautic' visible='true' version='4' changeset='20552914' lat='49.0916885' lon='10.0386423' />
   <node id='74889213' action='delete' timestamp='2014-04-30T20:22:19Z' uid='15748' user='bigbug21' visible='true' version='20' changeset='22051308' lat='49.1243806' lon='10.0697797'>
@@ -13478,7 +13481,7 @@
   <node id='2736149753' action='delete' timestamp='2014-03-23T10:26:36Z' uid='12982' user='miscosm' visible='true' version='1' changeset='21260854' lat='49.1197947' lon='10.0974568' />
   <node id='2902999825' timestamp='2014-06-06T15:49:05Z' uid='23030' user='AndreR' visible='true' version='1' changeset='22777921' lat='49.1180542' lon='10.0838092' />
   <node id='2902999826' timestamp='2014-06-06T15:49:05Z' uid='23030' user='AndreR' visible='true' version='1' changeset='22777921' lat='49.118096' lon='10.0866032' />
-  <node id='2902999827' timestamp='2017-09-28T06:03:01Z' uid='533465' user='GerdP' visible='true' version='2' changeset='52432241' lat='49.1181947' lon='10.0853046' />
+  <node id='2902999827' action='modify' timestamp='2017-09-28T06:03:01Z' uid='533465' user='GerdP' visible='true' version='2' changeset='52432241' lat='49.11816227353' lon='10.08547539573' />
   <node id='2902999828' timestamp='2017-09-28T06:03:01Z' uid='533465' user='GerdP' visible='true' version='2' changeset='52432241' lat='49.1182957' lon='10.0849601' />
   <node id='2902999829' timestamp='2014-06-06T15:49:05Z' uid='23030' user='AndreR' visible='true' version='1' changeset='22777921' lat='49.1183159' lon='10.0924229' />
   <node id='2902999830' timestamp='2017-09-28T06:03:01Z' uid='533465' user='GerdP' visible='true' version='2' changeset='52432241' lat='49.1184743' lon='10.0858441' />
@@ -26719,6 +26722,16 @@
     <tag k='tracktype' v='grade1' />
     <tag k='width' v='5' />
   </way>
+  <way id='-136735' action='modify' visible='true'>
+    <nd ref='-145116' />
+    <nd ref='88930030' />
+    <tag k='bridge' v='yes' />
+    <tag k='highway' v='primary' />
+    <tag k='maxspeed' v='50' />
+    <tag k='name' v='Jagstheimer Hauptstraße' />
+    <tag k='ref' v='B 290' />
+    <tag k='source:maxspeed' v='DE:urban' />
+  </way>
   <way id='24293183' action='modify' timestamp='2019-08-05T20:55:36Z' uid='6666066' user='Paramida' visible='true' version='4' changeset='73040249'>
     <nd ref='6532454244' />
     <nd ref='-137718' />
@@ -27647,6 +27660,7 @@
     <nd ref='-138626' />
     <nd ref='-138625' />
     <nd ref='-138623' />
+    <nd ref='-145161' />
     <nd ref='2343881780' />
     <tag k='color' v='1 1 1' />
     <tag k='highway' v='track' />
@@ -30678,6 +30692,7 @@
     <nd ref='88930268' />
     <nd ref='275724296' />
     <nd ref='-138624' />
+    <nd ref='-145173' />
     <nd ref='2343881780' />
     <nd ref='275724298' />
     <nd ref='293586915' />
@@ -31084,9 +31099,9 @@
     <tag k='name' v='Hansgasse' />
     <tag k='width' v='3' />
   </way>
-  <way id='148255607' timestamp='2020-03-20T15:05:31Z' uid='8671148' user='Connecticut' visible='true' version='4' changeset='82436914'>
+  <way id='148255607' action='modify' timestamp='2020-03-20T15:05:31Z' uid='8671148' user='Connecticut' visible='true' version='4' changeset='82436914'>
     <nd ref='1036611808' />
-    <nd ref='88930030' />
+    <nd ref='-145116' />
     <tag k='bridge' v='yes' />
     <tag k='highway' v='primary' />
     <tag k='layer' v='1' />
@@ -48834,7 +48849,7 @@
     <nd ref='5735055125' />
     <tag k='natural' v='wood' />
   </way>
-  <way id='713098515' timestamp='2019-08-12T15:23:13Z' uid='1214027' user='axelr' visible='true' version='1' changeset='73273882'>
+  <way id='713098515' action='modify' timestamp='2019-08-12T15:23:13Z' uid='1214027' user='axelr' visible='true' version='1' changeset='73273882'>
     <nd ref='2902999832' />
     <nd ref='2902999830' />
     <nd ref='5134433344' />
@@ -48846,6 +48861,7 @@
     <tag k='name' v='Sulzbrunnenstraße' />
     <tag k='proposed' v='residential' />
     <tag k='source' v='Stadtblatt Crailsheim, 47. Jahrgang, Nummer 23, Seite 3 unten' />
+    <tag k='width' v='7' />
   </way>
   <way id='713098516' timestamp='2019-08-12T15:23:13Z' uid='1214027' user='axelr' visible='true' version='1' changeset='73273882'>
     <nd ref='6703511450' />
@@ -50460,6 +50476,7 @@
     <member type='way' ref='437278123' role='' />
     <member type='way' ref='437278126' role='' />
     <member type='way' ref='148255607' role='' />
+    <member type='way' ref='-136735' role='' />
     <member type='way' ref='148180537' role='' />
     <member type='way' ref='660952509' role='' />
     <member type='way' ref='437268083' role='' />
@@ -51186,6 +51203,7 @@
     <member type='way' ref='437268083' role='' />
     <member type='way' ref='660952509' role='' />
     <member type='way' ref='148180537' role='' />
+    <member type='way' ref='-136735' role='' />
     <member type='way' ref='148255607' role='' />
     <member type='way' ref='437278126' role='' />
     <member type='way' ref='437278123' role='' />
@@ -54599,6 +54617,7 @@
     <member type='way' ref='437268083' role='backward' />
     <member type='way' ref='660952509' role='backward' />
     <member type='way' ref='148180537' role='backward' />
+    <member type='way' ref='-136735' role='backward' />
     <member type='way' ref='148255607' role='backward' />
     <member type='way' ref='437278126' role='backward' />
     <member type='way' ref='437278123' role='backward' />
@@ -55548,6 +55567,7 @@
     <member type='way' ref='437278123' role='' />
     <member type='way' ref='437278126' role='' />
     <member type='way' ref='148255607' role='' />
+    <member type='way' ref='-136735' role='' />
     <member type='way' ref='148180537' role='' />
     <member type='way' ref='660952509' role='' />
     <member type='way' ref='437268083' role='' />
@@ -55703,6 +55723,7 @@
     <member type='way' ref='437268083' role='' />
     <member type='way' ref='660952509' role='' />
     <member type='way' ref='148180537' role='' />
+    <member type='way' ref='-136735' role='' />
     <member type='way' ref='148255607' role='' />
     <member type='way' ref='437278126' role='' />
     <member type='way' ref='437278123' role='' />
@@ -56775,6 +56796,7 @@
     <member type='way' ref='437268083' role='' />
     <member type='way' ref='660952509' role='' />
     <member type='way' ref='148180537' role='' />
+    <member type='way' ref='-136735' role='' />
     <member type='way' ref='148255607' role='' />
     <member type='way' ref='437278126' role='' />
     <member type='way' ref='437278123' role='' />
