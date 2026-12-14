@@ -73,7 +73,15 @@
     "let": { "if_lobby": "(%remote_role != 'client')" }
   },
   {"comment": { "# playback": "setup_traffic_wo_pedestrians", "context": "primary_scene" }},
-  { "playback": "setup_traffic_with_pedestrians", "context": "primary_scene" },
+  {
+    "call": "execute_in_physics_thread",
+    "context": "primary_scene",
+    "arguments": {
+      "command": {
+        "playback": "setup_traffic_with_pedestrians"
+      }
+    }
+  },
   {"comment": { "# playback": "setup_traffic_only_pedestrians", "context": "primary_scene" }},
   {
     "comment": {

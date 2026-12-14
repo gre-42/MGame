@@ -43,6 +43,11 @@
           "prefix": "m5_1_",
           "osm": "file://$__DIR__/../nyc/map_nyc.osm",
           "transform": { "position": [-5000, 1000], "rotation": 180, "scale": 1 }
+        },
+        {
+          "prefix": "m2_1_",
+          "osm": "file://$__DIR__/../jb/map_jb.osm",
+          "transform": { "position": [0, 5000], "rotation": 90, "scale": 1 }
         }
       ],
       "osm_layers": [
@@ -94,8 +99,13 @@
     }
   },
   {
-    "playback": "setup_traffic_with_pedestrians",
-    "context": "primary_scene"
+    "call": "execute_in_physics_thread",
+    "context": "primary_scene",
+    "arguments": {
+      "command": {
+        "playback": "setup_traffic_with_pedestrians"
+      }
+    }
   },
   {
     "required": "%if_graphics",
