@@ -50,6 +50,28 @@
           "transform": { "position": [0, 5000], "rotation": 90, "scale": 1 }
         }
       ],
+      "osm_styles": [
+        {
+          "bounding_sphere": { "center": [0, 0], "radius": 4000 },
+          "default_terrain_type": "asphalt"
+        },
+        {
+          "bounding_sphere": { "center": [-4000, 4000], "radius": 4000 },
+          "default_terrain_type": "stone"
+        },
+        {
+          "bounding_sphere": { "center": [-5000, -2000], "radius": 4000 },
+          "default_terrain_type": "stone"
+        },
+        {
+          "bounding_sphere": { "center": [-5000, 1000], "radius": 4000 },
+          "default_terrain_type": "stone"
+        },
+        {
+          "bounding_sphere": { "center": [0, 5000], "radius": 4000 },
+          "default_terrain_type": "grass"
+        }
+      ],
       "osm_layers": [
         "file://$__DIR__/../jfk_i11l_airport_extended/map_jfk_i11l_airport_extended.osm",
         "file://$__DIR__/../jfk_i11l_airport/map_jfk_i11l_airport.osm",
