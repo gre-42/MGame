@@ -567,6 +567,13 @@
   <node id='-50714' action='modify' visible='true' lat='40.64085521937' lon='-73.77952673534' />
   <node id='-50715' action='modify' visible='true' lat='40.64081251453' lon='-73.78001215616' />
   <node id='-50767' action='modify' visible='true' lat='40.64335365397' lon='-73.79276874289' />
+  <node id='-50808' action='modify' visible='true' lat='40.64656648414' lon='-73.80886078417' />
+  <node id='-50809' action='modify' visible='true' lat='40.6446022781' lon='-73.80452084011' />
+  <node id='-50810' action='modify' visible='true' lat='40.64599159506' lon='-73.81147841128' />
+  <node id='-50812' action='modify' visible='true' lat='40.63995913977' lon='-73.79815621745' />
+  <node id='-50813' action='modify' visible='true' lat='40.63938499022' lon='-73.79688451655' />
+  <node id='-50814' action='modify' visible='true' lat='40.63628490376' lon='-73.79005085706' />
+  <node id='-50843' action='modify' visible='true' lat='40.64142104121' lon='-73.80136898256' />
   <node id='42788819' timestamp='2021-07-02T07:08:06Z' uid='14293' user='KindredCoda' visible='true' version='4' changeset='107294363' lat='40.6628534' lon='-73.8145226' />
   <node id='42788856' action='delete' timestamp='2021-07-02T07:02:36Z' uid='14293' user='KindredCoda' visible='true' version='6' changeset='107294087' lat='40.665143' lon='-73.804215' />
   <node id='42788888' timestamp='2026-05-11T12:19:11Z' uid='10678755' user='rat_lorand_grab' visible='true' version='10' changeset='182508784' lat='40.6632725' lon='-73.8034688' />
@@ -15060,7 +15067,7 @@
   <node id='2966959449' timestamp='2021-12-13T02:16:58Z' uid='2591427' user='snake21' visible='true' version='3' changeset='114864160' lat='40.6453843' lon='-73.7793001' />
   <node id='2994349324' timestamp='2025-04-24T10:16:37Z' uid='42123' user='Ropino' visible='true' version='5' changeset='165371157' lat='40.6544144' lon='-73.783537' />
   <node id='2994349325' timestamp='2021-12-11T05:56:26Z' uid='2591427' user='snake21' visible='true' version='2' changeset='114806974' lat='40.6577407' lon='-73.7898613' />
-  <node id='2994349326' timestamp='2016-03-13T01:10:41Z' uid='3176959' user='dwh1985' visible='true' version='2' changeset='37793203' lat='40.6413066' lon='-73.8008881' />
+  <node id='2994349326' action='delete' timestamp='2016-03-13T01:10:41Z' uid='3176959' user='dwh1985' visible='true' version='2' changeset='37793203' lat='40.6413066' lon='-73.8008881' />
   <node id='2994349327' action='delete' timestamp='2021-12-11T05:56:26Z' uid='2591427' user='snake21' visible='true' version='3' changeset='114806974' lat='40.6576186' lon='-73.7897811' />
   <node id='2994349328' timestamp='2016-03-13T01:10:41Z' uid='3176959' user='dwh1985' visible='true' version='2' changeset='37793203' lat='40.6409499' lon='-73.8003254' />
   <node id='2994349329' action='delete' timestamp='2021-12-11T05:56:26Z' uid='2591427' user='snake21' visible='true' version='2' changeset='114806974' lat='40.657528' lon='-73.7897708' />
@@ -15729,7 +15736,7 @@
   <node id='4057444757' timestamp='2016-03-13T01:10:38Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6404599' lon='-73.7989579' />
   <node id='4057444758' action='delete' timestamp='2016-03-13T01:10:38Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6403608' lon='-73.7988914' />
   <node id='4057444759' action='delete' timestamp='2016-03-13T01:10:38Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6402852' lon='-73.7988059' />
-  <node id='4057444760' timestamp='2016-03-13T01:10:38Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6411571' lon='-73.800672' />
+  <node id='4057444760' action='delete' timestamp='2016-03-13T01:10:38Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6411571' lon='-73.800672' />
   <node id='4057444761' timestamp='2016-03-13T01:10:39Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6415877' lon='-73.8012205' />
   <node id='4057444762' timestamp='2016-03-13T01:10:39Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6417678' lon='-73.801389' />
   <node id='4057444764' timestamp='2016-03-13T01:10:39Z' uid='3176959' user='dwh1985' visible='true' version='1' changeset='37793203' lat='40.6425767' lon='-73.8019926' />
@@ -92803,17 +92810,22 @@
     <nd ref='-47630' />
     <nd ref='4059010906' />
     <nd ref='4059010916' />
+    <nd ref='-50810' />
     <nd ref='-47498' />
     <nd ref='4059869967' />
+    <nd ref='-50843' />
     <nd ref='2994349328' />
     <nd ref='-47381' />
     <nd ref='45351201' />
+    <nd ref='-50812' />
+    <nd ref='-50813' />
     <nd ref='4058790050' />
     <nd ref='-47377' />
     <nd ref='45349118' />
     <nd ref='-47375' />
     <nd ref='4058790018' />
     <nd ref='-47376' />
+    <nd ref='-50814' />
     <nd ref='1168704602' />
     <nd ref='-47374' />
     <nd ref='4058548437' />
@@ -93106,6 +93118,8 @@
     <nd ref='4057444773' />
     <nd ref='1744054649' />
     <nd ref='45348116' />
+    <nd ref='-50809' />
+    <nd ref='-50808' />
     <nd ref='1744040972' />
     <nd ref='2994349332' />
     <nd ref='14158138013' />
@@ -105830,10 +105844,8 @@
     <tag k='aeroway' v='taxiway' />
     <tag k='ref' v='TT' />
   </way>
-  <way id='162541642' timestamp='2018-10-09T16:24:10Z' uid='6556551' user='TWHB' visible='true' version='5' changeset='63352305'>
+  <way id='162541642' action='modify' timestamp='2018-10-09T16:24:10Z' uid='6556551' user='TWHB' visible='true' version='5' changeset='63352305'>
     <nd ref='2994349328' />
-    <nd ref='4057444760' />
-    <nd ref='2994349326' />
     <nd ref='2994352440' />
     <nd ref='4057444761' />
     <nd ref='4057444762' />
