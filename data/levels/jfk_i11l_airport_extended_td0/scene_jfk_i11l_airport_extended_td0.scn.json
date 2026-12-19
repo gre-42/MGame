@@ -51,7 +51,7 @@
         },
         {
           "osm": "file://$__DIR__/../jb/map_jb.osm",
-          "transform": { "position": [-1000, 1000], "rotation": 0, "scale": 1 }
+          "transform": { "position": [-2000, 1000], "rotation": 0, "scale": 1 }
         }
       ],
       "osm_styles": [
@@ -80,7 +80,7 @@
           "default_terrain_type": "grass"
         },
         {
-          "bounding_sphere": { "center": [-1000, 1000], "radius": 4000 },
+          "bounding_sphere": { "center": [-2000, 1000], "radius": 4000 },
           "default_terrain_type": "grass"
         }
       ],
