@@ -12,6 +12,7 @@
       "name": "osm_map",
       "filenames": "%osm_layers",
       "insert": "%osm_insert",
+      "generate_inserts": "%osm_generate_inserts",
       "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
       "heightmap": "%osm_heightmap",
       "heightmap_dilation": 5,
@@ -59,8 +60,8 @@
           "#Road007_No_Lines_Bright_256"]
       },
       "bounding_terrain_type": "grass",
+      "default_terrain_type": "asphalt",
       "ditch_terrain_type": "stone",
-      "styles": "%osm_styles",
       "terrain_materials": {
         "grass": "surface_base_grass",
         "wayside1_grass": "surface_base_grass",
