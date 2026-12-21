@@ -58,6 +58,8 @@ For instructions how to add a custom stage, see [CONTRIBUTING](CONTRIBUTING.md).
 
 ![Screenshot-JFK-I11l-Airport-2026-12-19.png](media/JFK_I11l_Airport-2026-12-19.png)
 
+![Screenshot-JFK-I11l-Airport-night-2026-12-21.png](media/JFK_I11l_Airport-night-2026-12-21.png)
+
 ## Acknowledgments  
 
 Special thanks to the [OpenStreetMap community](https://www.openstreetmap.org/) for
