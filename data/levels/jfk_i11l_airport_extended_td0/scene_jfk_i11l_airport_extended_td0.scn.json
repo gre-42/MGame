@@ -67,8 +67,8 @@
       ],
       "osm_generate_inserts": {
         "domain": {"min": [-10000, -10000], "max": [10000, 10000]},
-        "cell_size": [3000, 3000],
-        "translation_noise": [300, 300],
+        "cell_size": [5000, 5000],
+        "translation_noise": [3000, 3000],
         "rotations": [0, 90, 180, 270],
         "maps": [
           {
