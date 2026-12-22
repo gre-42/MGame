@@ -33,31 +33,6 @@
           "osm": "file://$__DIR__/../nyc/map_nyc.osm",
           "style": { "default_terrain_type": "stone" },
           "transform": { "position": [-4000, 4000], "rotation": 0, "scale": 1 }
-        },
-        {
-          "osm": "file://$__DIR__/../jb/map_jb.osm",
-          "style": { "default_terrain_type": "grass" },
-          "transform": { "position": [-5000, -2000], "rotation": 90, "scale": 1 }
-        },
-        {
-          "osm": "file://$__DIR__/../jb/map_jb.osm",
-          "style": { "default_terrain_type": "grass" },
-          "transform": { "position": [-5000, 1000], "rotation": 180, "scale": 1 }
-        },
-        {
-          "osm": "file://$__DIR__/../jb/map_jb.osm",
-          "style": { "default_terrain_type": "grass" },
-          "transform": { "position": [0, 5000], "rotation": 90, "scale": 1 }
-        },
-        {
-          "osm": "file://$__DIR__/../jb/map_jb.osm",
-          "style": { "default_terrain_type": "grass" },
-          "transform": { "position": [-1000, 5000], "rotation": 0, "scale": 1 }
-        },
-        {
-          "osm": "file://$__DIR__/../jb/map_jb.osm",
-          "style": { "default_terrain_type": "grass" },
-          "transform": { "position": [-2000, 1000], "rotation": 0, "scale": 1 }
         }
       ],
       "osm_layers": [
@@ -65,20 +40,43 @@
         "file://$__DIR__/../jfk_i11l_airport/map_jfk_i11l_airport.osm",
         "file://$__DIR__/../jfk_i11l_airport_td0/map_jfk_i11l_airport_td0.osm"
       ],
-      "osm_generate_inserts": {
-        "domain": {"min": [-10000, -10000], "max": [10000, 10000]},
-        "cell_size": [5000, 5000],
-        "translation_noise": [3000, 3000],
-        "rotations": [0, 90, 180, 270],
-        "maps": [
-          {
-            "osm": "file://$__DIR__/../jb/map_jb.osm",
-            "style": {
-              "default_terrain_type": "grass"
+      "osm_generate_inserts": [
+        {
+          "domain": {"min": [-10000, -10000], "max": [10000, 10000]},
+          "cell_size": [5000, 5000],
+          "translation_noise": [3000, 3000],
+          "rotations": [0, 90, 180, 270],
+          "maps": [
+            {
+              "osm": "file://$__DIR__/../templates/village_500_citizens.osm",
+              "style": {
+                "default_terrain_type": "grass"
+              }
+            },
+            {
+              "osm": "file://$__DIR__/../templates/village_1000_citizens.osm",
+              "style": {
+                "default_terrain_type": "grass"
+              }
             }
-          }
-        ]
-      },
+          ]
+        },
+        {
+          "domain": {"min": [-10000, -10000], "max": [10000, 10000]},
+          "cell_size": [5000, 5000],
+          "translation_noise": [3000, 3000],
+          "rotations": [0, 90, 180, 270],
+          "maps": [
+            {
+              "osm": "file://$__DIR__/../templates/street_net_10km.osm",
+              "style": {
+                "smoothen_ways": false,
+                "default_terrain_type": "grass"
+              }
+            }
+          ]
+        }
+      ],
       "osm_heightmap": "file://$__DIR__/../jfk_i11l_airport_extended/heightmap.png",
       "if_has_overlay": false,
       "if_primary_dirtmap": true,
