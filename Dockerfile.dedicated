@@ -21,6 +21,7 @@ RUN --mount=type=cache,target=/app/Mlib/LHURelease \
  && echo "Copy artifacts to their destination" 1>&2 \
  && mkdir Build \
  && cp -a Mlib/LHURelease/Bin/* Mlib/LHURelease/Lib/* \
-    Mlib/LHURelease/DebugUtils/*.so* Mlib/LHURelease/Detour/*.so* \
-    Mlib/LHURelease/Recast/*.so* Mlib/LHURelease/DetourTileCache/*.so* \
+    Mlib/LHURelease/poly2tri/libpoly2tri.so \
+    Mlib/LHURelease/recastnavigation/DebugUtils/*.so* Mlib/LHURelease/recastnavigation/Detour/*.so* \
+    Mlib/LHURelease/recastnavigation/Recast/*.so* Mlib/LHURelease/recastnavigation/DetourTileCache/*.so* \
     Build/
