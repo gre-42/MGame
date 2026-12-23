@@ -1,4 +1,4 @@
-.PHONY: recastnavigation build run run_dev test compress pack_snap flame_graph headless_up headless_down headless_logs emsdk_up emsdk_down
+.PHONY: build run run_dev test compress pack_snap flame_graph headless_up headless_down headless_logs emsdk_up emsdk_down
 SHELL := /bin/bash
 
 ostype != uname
@@ -134,11 +134,7 @@ endif
 SKIP_TESTS ?= 0
 CACHE ?= 0
 
-all: recastnavigation cmake build package test_package
-
-recastnavigation:
-	make -C Mlib recastnavigation \
-		CMAKE_BUILD_TYPE=$(CMAKE_BUILD_TYPE)
+all: cmake build package test_package
 
 echo_build_dir:
 	@echo "$(BUILD_SUBDIR)"
@@ -249,7 +245,6 @@ package:
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibOs.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibPhysics.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibPlayers.dll \
-			Mlib/$(BUILD_SUBDIR)/Bin/libMlibPoly2Tri.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibProctree.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibRegex.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibRemote.dll \
@@ -261,9 +256,10 @@ package:
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibStb.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibStrings.dll \
 			Mlib/$(BUILD_SUBDIR)/Bin/libMlibTime.dll \
-			Mlib/$(PLATFORM_CHAR)RecastBuild/DebugUtils/libDebugUtils.dll \
-			Mlib/$(PLATFORM_CHAR)RecastBuild/Detour/libDetour.dll \
-			Mlib/$(PLATFORM_CHAR)RecastBuild/Recast/libRecast.dll \
+			Mlib/$(BUILD_SUBDIR)/poly2tri/libpoly2tri.dll \
+			Mlib/$(BUILD_SUBDIR)/recastnavigation/DebugUtils/libDebugUtils.dll \
+			Mlib/$(BUILD_SUBDIR)/recastnavigation/Detour/libDetour.dll \
+			Mlib/$(BUILD_SUBDIR)/recastnavigation/Recast/libRecast.dll \
 			/clang64/bin/glfw3.dll \
 			/clang64/bin/libc++.dll \
 			/clang64/bin/libicudt*.dll \
@@ -282,9 +278,10 @@ package:
 			Mlib/$(BUILD_SUBDIR)/Bin/download_heightmap \
 			Mlib/$(BUILD_SUBDIR)/Bin/render_scene_file \
 			Mlib/$(BUILD_SUBDIR)/Lib/ \
-			Mlib/$(PLATFORM_CHAR)RecastBuild/DebugUtils/libDebugUtils.so* \
-			Mlib/$(PLATFORM_CHAR)RecastBuild/Detour/libDetour.so* \
-			Mlib/$(PLATFORM_CHAR)RecastBuild/Recast/libRecast.so* \
+			Mlib/$(BUILD_SUBDIR)/poly2tri/libpoly2tri.so \
+			Mlib/$(BUILD_SUBDIR)/recastnavigation/DebugUtils/libDebugUtils.so* \
+			Mlib/$(BUILD_SUBDIR)/recastnavigation/Detour/libDetour.so* \
+			Mlib/$(BUILD_SUBDIR)/recastnavigation/Recast/libRecast.so* \
 			$(PACKAGE_DIR)/; \
 	fi
 
@@ -297,7 +294,7 @@ test_package:
 	fi
 
 pack_snap:
-	$(MAKE) build BUILD_TARGET="recastnavigation build" CMAKE_BUILD_TYPE=Release CLANG=1 GDB=0
+	$(MAKE) build BUILD_TARGET="build" CMAKE_BUILD_TYPE=Release CLANG=1 GDB=0
 	rsync --archive "$(SOURCE_C_DIR)/Mlib/LURelease/Bin/" Bin
 	rsync --archive \
 		--include='*.so' \
@@ -305,9 +302,6 @@ pack_snap:
 		--include='*.so.?.?.?' \
 		--exclude='*' \
 		"$(SOURCE_C_DIR)/Mlib/LURelease/Lib/" \
-		"$(SOURCE_C_DIR)/Mlib/$(PLATFORM_CHAR)RecastBuild/DebugUtils/" \
-		"$(SOURCE_C_DIR)/Mlib/$(PLATFORM_CHAR)RecastBuild/Detour/" \
-		"$(SOURCE_C_DIR)/Mlib/$(PLATFORM_CHAR)RecastBuild/Recast/" \
 		Lib
 	$(MAKE) -f Makefile.user compress CMAKE_BUILD_TYPE=Release CLANG=1 GDB=0
 	snapcraft pack
