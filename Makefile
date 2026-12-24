@@ -167,9 +167,9 @@ empackage_compressed:
 		python3 /emsdk/upstream/emscripten/tools/file_packager.py   \
 		public/client/assets_compressed.data \
 		--preload \
-			compression/data@/res/data \
-			compression/dest/compressed@/res/dest/compressed \
-			compression/dest/compressed.extended@/res/dest/compressed.extended \
+			compression/data@/res/compression/data \
+			compression/dest/compressed@/res/compression/dest/compressed \
+			compression/dest/compressed.extended@/res/compression/dest/compressed.extended \
 			appdata@/res/appdata \
 		--js-output=public/client/assets_compressed.js \
 		--export-es6 \
