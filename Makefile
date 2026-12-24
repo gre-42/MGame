@@ -156,8 +156,8 @@ empackage:
 		python3 /emsdk/upstream/emscripten/tools/file_packager.py   \
 		public/client/assets.data \
 		--preload \
-			data \
-			appdata \
+			data@/res/data \
+			appdata@/res/appdata \
 		--js-output=public/client/assets.js \
 		--export-es6 \
 		--use-preload-cache
@@ -167,10 +167,10 @@ empackage_compressed:
 		python3 /emsdk/upstream/emscripten/tools/file_packager.py   \
 		public/client/assets_compressed.data \
 		--preload \
-			compression/data \
-			compression/dest/compressed \
-			compression/dest/compressed.extended \
-			appdata \
+			compression/data@/res/data \
+			compression/dest/compressed@/res/dest/compressed \
+			compression/dest/compressed.extended@/res/dest/compressed.extended \
+			appdata@/res/appdata \
 		--js-output=public/client/assets_compressed.js \
 		--export-es6 \
 		--use-preload-cache
