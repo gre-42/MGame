@@ -11,6 +11,7 @@ services:
       "data",
       "data/levels/main/main.scn.json",
       "--app_reldir", ".vanilla_rally",
+      "--www_dir", "/app/public/fetch",
       "--print_render_residual_time",
       "--remote_site_id", "42",
       "--udp_ip", "0.0.0.0",
