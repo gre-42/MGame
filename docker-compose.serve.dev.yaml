@@ -28,8 +28,9 @@ services:
       - ./appdata:/root/.vanilla_rally:rw
       - ./data:/app/data:ro
       - ./private:/app/private:ro
-      - ./public/server:/app/public/server:ro
       - ./public/client:/app/public/client:ro
+      - ./public/fetch:/app/public/fetch:ro
+      - ./public/server:/app/public/server:ro
       - ./Mlib/E64URelease/Bin:/app/public/game:ro
       - ./Mlib/Web_Transport_Udp/certs/wt-hash.json:/app/wt-hash.json:ro
 
