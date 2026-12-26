@@ -114,10 +114,10 @@
         "playback": "_update_time_of_day"
       },
       {
-        "required": "(%remote_role != 'client')",
+        "required": ["(%remote_role != 'client')", "(%loaded_level_id != %null)"],
         "execute": [
           {
-            "required": ["(%loaded_game_mode == 'rally')", "(%loaded_level_id != %null)"],
+            "required": "(%loaded_game_mode == 'rally')",
             "exclude": "%if_lobby",
             "execute": [
               {
