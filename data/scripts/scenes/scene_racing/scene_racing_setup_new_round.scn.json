@@ -13,8 +13,8 @@
       }
     },
     {
-      "required": "(%remote_role != 'client')",
-      "exclude": "(%loaded_level_id == %null)",
+      "required": ["(%remote_role != 'client')", "(%loaded_level_id != %null)"],
+      "exclude": "%if_lobby",
       "call": "reset_countdown_start",
       "arguments": {
         "duration": 5

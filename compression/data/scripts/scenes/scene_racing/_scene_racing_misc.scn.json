@@ -117,8 +117,8 @@
         "required": "(%remote_role != 'client')",
         "execute": [
           {
-            "required": "(%loaded_game_mode == 'rally')",
-            "exclude": "(%loaded_level_id != %null)",
+            "required": ["(%loaded_game_mode == 'rally')", "(%loaded_level_id != %null)"],
+            "exclude": "%if_lobby",
             "execute": [
               {
                 "call": "set_race_identifier_and_reload_history",
