@@ -17,7 +17,8 @@
       "exclude": "%if_lobby",
       "call": "reset_countdown_start",
       "arguments": {
-        "duration": 5
+        "duration": 5,
+        "must_exist": false
       }
     },
     {
