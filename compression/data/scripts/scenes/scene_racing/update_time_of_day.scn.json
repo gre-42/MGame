@@ -188,7 +188,7 @@
   {
     "declare_macro": "_update_time_of_day",
     "content": {
-      "required": "%if_graphics",
+      "required": ["%if_graphics", "(%loaded_level_id != %null)"],
       "execute": [
         { "playback": "_delete_lights_for_time_of_day" },
         { "playback": "_create_lights_for_time_of_day" },
