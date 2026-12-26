@@ -157,7 +157,6 @@ empackage:
 		public/client/assets.data \
 		--preload \
 			data@/res/data \
-			appdata@/res/appdata \
 		--js-output=public/client/assets.js \
 		--export-es6 \
 		--use-preload-cache
@@ -170,7 +169,6 @@ empackage_compressed:
 			compression/data@/res/compression/data \
 			compression/dest/compressed@/res/compression/dest/compressed \
 			compression/dest/compressed.extended@/res/compression/dest/compressed.extended \
-			appdata@/res/appdata \
 		--js-output=public/client/assets_compressed.js \
 		--export-es6 \
 		--use-preload-cache
