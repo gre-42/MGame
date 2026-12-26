@@ -14,11 +14,10 @@
     },
     {
       "required": "(%remote_role != 'client')",
-      "exclude": "%if_lobby",
+      "exclude": "(%loaded_level_id == %null)",
       "call": "reset_countdown_start",
       "arguments": {
-        "duration": 5,
-        "must_exist": false
+        "duration": 5
       }
     },
     {

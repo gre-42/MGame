@@ -118,7 +118,7 @@
         "execute": [
           {
             "required": "(%loaded_game_mode == 'rally')",
-            "exclude": "%if_lobby",
+            "exclude": "(%loaded_level_id != %null)",
             "execute": [
               {
                 "call": "set_race_identifier_and_reload_history",
