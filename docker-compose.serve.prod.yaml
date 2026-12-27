@@ -5,9 +5,9 @@ services:
       dockerfile: Dockerfile.dedicated
     command: [
       "Build/render_scene_file",
-      "data",
+      "compression/data;compression/dest/compressed;compression/dest/compressed.extended;compression/dest/compressed.private",
       "data/levels/main/main.scn.json",
-      "--app_reldir", ".vanilla_rally",
+      "--app_reldir", ".vanilla_rally_compressed",
       "--print_render_residual_time",
       "--remote_site_id", "42",
       "--udp_ip", "0.0.0.0",
@@ -21,7 +21,7 @@ services:
       REMOTE_IP: "${REMOTE_IP}"
       REMOTE_SECRET: "${REMOTE_SECRET}"
     volumes:
-      - ./appdata:/root/.vanilla_rally:rw
+      - ./appdata:/root/.vanilla_rally_compressed:rw
       - ./data:/app/data:ro
       - ./private:/app/private:ro
       - ./public/client:/app/public/client:ro
