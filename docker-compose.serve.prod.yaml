@@ -14,6 +14,8 @@ services:
       "--udp_port", "8042",
       "--http_ip", "0.0.0.0",
       "--http_port", "8082",
+      "--mesh", "obj.gz",
+      "--animated_mesh", "mhx2.gz",
       "--compressed",
       "--flavor", "extended"
     ]
