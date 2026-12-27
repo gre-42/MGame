@@ -24,10 +24,10 @@
       {"include": "scenes/scene_loading.scn.json"},
       {"playback": "create_scene_loading"},
       {"include": "ui/textures_ui2.scn.json"},
-      {"include": "gallery.scn.json"},
-      {"include": "textures/textures.scn.json"}
+      {"include": "gallery.scn.json"}
     ]
   },
+  {"include": "textures/textures.scn.json"},
   { "required": "%if_audio", "include": "audio/audio.scn.json"},
   {"include": "animations.scn.json"},
   {"include": "vehicle_classes/vehicle_classes.scn.json"},
