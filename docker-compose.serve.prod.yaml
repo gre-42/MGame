@@ -6,7 +6,7 @@ services:
     command: [
       "Build/render_scene_file",
       "compression/data;compression/dest/compressed;compression/dest/compressed.extended;compression/dest/compressed.private",
-      "data/levels/main/main.scn.json",
+      "compression/dest/compressed/levels/main/main.scn.json",
       "--app_reldir", ".vanilla_rally_compressed",
       "--print_render_residual_time",
       "--remote_site_id", "42",
@@ -22,7 +22,7 @@ services:
       REMOTE_SECRET: "${REMOTE_SECRET}"
     volumes:
       - ./appdata:/root/.vanilla_rally_compressed:rw
-      - ./data:/app/data:ro
+      - ./compression:/app/compression:ro
       - ./private:/app/private:ro
       - ./public/client:/app/public/client:ro
       - ./public/fetch:/app/public/fetch:ro
