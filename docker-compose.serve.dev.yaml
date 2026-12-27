@@ -38,14 +38,17 @@ services:
     build:
       context: Mlib/Web_Transport_Udp
     ports:
-      - "8443:443/udp" # WebTransport/HTTP/3 requires UDP
-      - "8443:443/tcp" # TCP required for initial HTTP handshake
+      - "8443:8443/udp" # WebTransport/HTTP/3 requires UDP
+      - "8443:8443/tcp" # TCP required for initial HTTP handshake
     environment:
+      LISTEN_PORT: "8443"
+      CERT_DIR: "/app/certs"
       TARGET_UDP_HOST: "game"
       TARGET_UDP_PORT: "8042"
       WT_VERBOSE: "0"
+      REMOTE_SECRET: "${REMOTE_SECRET}"
     volumes:
-      - ./Mlib/Web_Transport_Udp/certs:/etc/ssl/certs:ro
+      - ./Mlib/Web_Transport_Udp/certs:/app/certs:ro
 
   # udp-proxy:
   #   image: docker.io/subfuzion/netcat
