@@ -10,7 +10,7 @@
       "object_cluster_width": "%object_cluster_width",
       "name": "osm_map",
       "filenames": ["file://$__DIR__/map_arena_minimal.osm"],
-      "cache_filename": "file://$__APPDATA__/$loaded_level_id.cereal.binary",
+      "cache_filename": "file://$loaded_level_id.cereal.binary",
       "heightmap": "file://$__DIR__/../arena/heightmap.pgm",
       "terrain_textures": {
         "undefined": ["#pink"],
