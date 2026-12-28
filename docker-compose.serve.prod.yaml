@@ -5,10 +5,9 @@ services:
       dockerfile: Dockerfile.dedicated
     command: [
       "Build/render_scene_file",
-      "data;dest/compressed;dest/compressed.extended;dest/compressed.private",
-      "dest/compressed/levels/main/main.scn.json",
+      "levels/main/main.scn.json",
       "--external", "/app/appdata",
-      "--resources", "/app/compression",
+      "--resources", "/app/compression/data;/app/compression/dest/compressed;/app/compression/dest/compressed.extended;/app/compression/dest/compressed.private",
       "--www_dir", "/app/public/fetch",
       "--print_render_residual_time",
       "--remote_site_id", "42",
