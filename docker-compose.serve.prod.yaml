@@ -25,7 +25,7 @@ services:
       REMOTE_IP: "${REMOTE_IP}"
       REMOTE_SECRET: "${REMOTE_SECRET}"
     volumes:
-      - ./appdata:/appdata:rw
+      - ./appdata:/app/appdata:rw
       - ./compression:/app/compression:ro
       - ./private:/app/private:ro
       - ./public/client:/app/public/client:ro

@@ -9,8 +9,8 @@ services:
     command: [
       "Build/render_scene_file",
       "levels/main/main.scn.json",
-      "--resources", "data",
       "--external", "/app/appdata",
+      "--resources", "data",
       "--resources", "/app/resources",
       "--www_dir", "/app/public/fetch",
       "--print_render_residual_time",
@@ -19,6 +19,7 @@ services:
       "--udp_port", "8042",
       "--http_ip", "0.0.0.0",
       "--http_port", "8082",
+      "--compressed",
       "--flavor", "extended"
     ]
     environment:
