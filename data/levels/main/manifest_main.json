@@ -1,0 +1,31 @@
+{
+  "id": "main",
+  "title": "Main",
+  "required": {
+    "fixed": "%false",
+    "dynamic": []
+  },
+  "on_init": {
+    "declare_macro": "remote.level.load_main",
+    "content": {
+      "call": "load_scene",
+      "arguments": {
+        "filename": "file://$__DIR__/manifest_main.json"
+      }
+    }
+  },
+  "on_execute": [
+    {
+      "call": "globals",
+      "arguments": {
+        "loaded_level_id": "main"
+      }
+    },
+    {
+      "include": "scene_main.scn.json"
+    }
+  ],
+  "database": {
+    "game_modes": []
+  }
+}

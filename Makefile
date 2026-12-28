@@ -24,7 +24,7 @@ PLATFORM_CHAR != $(MAKE) --silent -C Mlib echo_platform_char
 PACKAGE_DIR = $(BUILD_SUBDIR)
 BIN_ARTIFACT_DIR ?= $(SOURCE_C_DIR)/Mlib/$(BUILD_SUBDIR)/Bin
 ASSET_DIRS ?= data
-LEVEL ?= levels/main/main.scn.json
+LEVEL ?= levels/main/manifest_main.json
 RUN_ARGS ?=
 FILE_EXT_ARGS ?=
 ifeq ($(COMPRESSED),1)

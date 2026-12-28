@@ -3,12 +3,6 @@
     "include": "scripts/include_all.scn.json"
   },
   {
-    "call": "globals",
-    "arguments": {
-      "loaded_level_id": null
-    }
-  },
-  {
     "call": "create_physics_scene",
     "arguments": {
       "name": "primary_scene",
