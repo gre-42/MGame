@@ -63,8 +63,8 @@
         },
         canvas: document.getElementById('canvas'),
         arguments: [
-          "compression/data;compression/dest/compressed;compression/dest/compressed.extended",
-          "compression/dest/compressed/levels/main/main.scn.json",
+          "levels/main/main.scn.json",
+          "--resources", "compression/data;compression/dest/compressed;compression/dest/compressed.extended",
           "--fetch_url", "../fetch",
           "--mesh", "obj.gz",
           "--animated_mesh", "mhx2.gz",
