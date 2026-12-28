@@ -8,8 +8,8 @@ services:
       - "8082:8082/tcp"
     command: [
       "Build/render_scene_file",
-      "data",
-      "data/levels/main/main.scn.json",
+      "levels/main/main.scn.json",
+      "--resources", "data",
       "--external", "/app/appdata",
       "--resources", "/app/resources",
       "--www_dir", "/app/public/fetch",

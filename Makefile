@@ -24,15 +24,15 @@ PLATFORM_CHAR != $(MAKE) --silent -C Mlib echo_platform_char
 PACKAGE_DIR = $(BUILD_SUBDIR)
 BIN_ARTIFACT_DIR ?= $(SOURCE_C_DIR)/Mlib/$(BUILD_SUBDIR)/Bin
 ASSET_DIRS ?= data
-LEVEL ?= data/levels/main/main.scn.json
+LEVEL ?= levels/main/main.scn.json
 RUN_ARGS ?=
 FILE_EXT_ARGS ?=
 ifeq ($(COMPRESSED),1)
 	override ASSET_DIRS := compression/data;compression/dest/compressed;compression/dest/compressed.extended;compression/dest/compressed.private
 	override FILE_EXT_ARGS := --mesh obj.gz --animated_mesh mhx2.gz --audio mp3 --compressed
-	APP_RELDIR := .vanilla_rally_compressed
+	EXTERNAL := $$HOME/.vanilla_rally_compressed
 else
-	APP_RELDIR := .vanilla_rally
+	EXTERNAL := $$HOME/.vanilla_rally
 endif
 ifeq ($(HEADLESS),1)
 	override RUN_ARGS :=              \
@@ -181,9 +181,9 @@ run:
 	TSAN_OPTIONS="second_deadlock_stack=1 suppressions=$(SOURCE_C_DIR)/suppressions.txt" \
 	ENABLE_OSM_MAP_CACHE=$(CACHE)                                  \
 	$(LIMIT_ARGS) $(PERF_ARGS) $(GDB_ARGS) "$(BIN_DIR)/render_scene_file"        \
-	    "$(ASSET_DIRS)"                                            \
 	    "$(LEVEL)"                                                 \
-	    --app_reldir $(APP_RELDIR)                                 \
+	    --resources "$(ASSET_DIRS)"                                \
+	    --external "$(EXTERNAL)"                                   \
 	    --print_render_residual_time                               \
 	    $(SHOW_MOUSE_CURSOR_ARGS)                                  \
 	    $(PRINT_MATERIALS_ARGS)                                    \
