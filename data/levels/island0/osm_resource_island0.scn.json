@@ -30,6 +30,7 @@
       },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
+      "ditch_terrain_type": "grass",
       "terrain_materials": {
         "grass": "surface_base_sand",
         "wayside1_grass": "surface_base_sand",
@@ -124,7 +125,9 @@
       "grass_foliagemap_period": 38.4,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 128,
-      "uv_scale_street": 0.0125,
+      "uv_scale_street": {
+        "street": 0.0125
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,

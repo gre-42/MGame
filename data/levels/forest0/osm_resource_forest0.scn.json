@@ -21,6 +21,7 @@
       },
       "bounding_terrain_type": "grass",
       "default_terrain_type": "grass",
+      "ditch_terrain_type": "grass",
       "terrain_materials": {
         "grass": "surface_base_grass",
         "wayside1_grass": "surface_base_grass",
@@ -88,7 +89,9 @@
       "scale": 1,
       "uv_scale_terrain": 3e-1,
       "uv_period_terrain": 8,
-      "uv_scale_street": 1e-1,
+      "uv_scale_street": {
+        "street": 1e-1
+      },
       "uv_scale_facade": 2.5e-1,
       "uv_scale_ceiling": 1e-1,
       "uv_scale_barrier_wall": 1e0,
