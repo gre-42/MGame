@@ -1,0 +1,7 @@
+[
+  { "path": "levels/jfk_i11l_airport_extended_td0/create_spectator_cameras_jfk_i11l_airport_extended_td0.scn.json", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_extended_td0/icon.png", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_extended_td0/manifest_jfk_i11l_airport_extended_td0.json", "copy": {} },
+  { "path": "levels/jfk_i11l_airport_extended_td0/scene_jfk_i11l_airport_extended_td0.scn.json", "sed": { "substitute": [
+    ["\\.osm", ".osm.gz"]] } }
+]
