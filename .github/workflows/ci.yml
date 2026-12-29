@@ -112,7 +112,9 @@ jobs:
     runs-on: windows-latest
 
     steps:
-      - uses: ilammy/msvc-dev-cmd@v1
+      - uses: TheMrMilchmann/setup-msvc-dev@v4
+        with:
+        arch: x64
       
       - name: Disable Windows Defender
         run: Set-MpPreference -DisableRealtimeMonitoring $true
@@ -131,14 +133,14 @@ jobs:
           PowerShell -ExecutionPolicy Bypass Mlib/install_openssl.ps1 || exit /b
           PowerShell -ExecutionPolicy Bypass Mlib/build_openal_soft.ps1 || exit /b
           set CMAKE_BUILD_TYPE=${{ github.event.inputs.build_type || 'Release' }}
-          cmd /C Mlib\build_zlib.cmd || exit /b
+          call cmd /C Mlib\build_zlib.cmd || exit /b
 
       - name: Build
         shell: cmd
         run: |
           set VCPKG_ROOT=%VCPKG_INSTALLATION_ROOT%
           set CMAKE_BUILD_TYPE=${{ github.event.inputs.build_type || 'Release' }}
-          cmd /C Mlib\build_scene_renderer.cmd || exit /b
+          call cmd /C Mlib\build_scene_renderer.cmd || exit /b
         env:
           CMAKE_BUILD_PARALLEL_LEVEL: 4
 
@@ -146,7 +148,7 @@ jobs:
         shell: cmd
         run: |
           set CMAKE_BUILD_TYPE=${{ github.event.inputs.build_type || 'Release' }}
-          cmd /C Mlib\package_scene_renderer.cmd || exit /b
+          call cmd /C Mlib\package_scene_renderer.cmd || exit /b
 
       - name: Archive artifact
         uses: actions/upload-artifact@v7
