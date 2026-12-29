@@ -107,6 +107,10 @@ PERF_ARGS :=
 ifeq ($(PERF),1)
 	PERF_ARGS := perf record -F 99 -a -g --
 endif
+FPS_ARGS :=
+ifeq ($(FPS),1)
+	FPS_ARGS := mangohud
+endif
 PRINT_MATERIALS_ARGS :=
 ifeq ($(PMAT),1)
 	PRINT_MATERIALS_ARGS := --print_rendered_materials
@@ -180,7 +184,7 @@ run:
 	$(OMP_ENV)                                                     \
 	TSAN_OPTIONS="second_deadlock_stack=1 suppressions=$(SOURCE_C_DIR)/suppressions.txt" \
 	ENABLE_OSM_MAP_CACHE=$(CACHE)                                  \
-	$(LIMIT_ARGS) $(PERF_ARGS) $(GDB_ARGS) "$(BIN_DIR)/render_scene_file"        \
+	$(LIMIT_ARGS) $(FPS_ARGS) $(PERF_ARGS) $(GDB_ARGS) "$(BIN_DIR)/render_scene_file"        \
 	    "$(LEVEL)"                                                 \
 	    --resources "$(ASSET_DIRS)"                                \
 	    --external "$(EXTERNAL)"                                   \
