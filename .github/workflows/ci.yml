@@ -114,7 +114,7 @@ jobs:
     steps:
       - uses: TheMrMilchmann/setup-msvc-dev@v4
         with:
-        arch: x64
+          arch: x64
       
       - name: Disable Windows Defender
         run: Set-MpPreference -DisableRealtimeMonitoring $true
