@@ -274,6 +274,7 @@ package:
 			/clang64/bin/libopenal-1.dll \
 			/clang64/bin/libunwind.dll \
 			/clang64/bin/libwinpthread-1.dll \
+			/clang64/bin/libz-1.dll \
 			/clang64/bin/vulkan-1.dll \
 			$(PACKAGE_DIR)/; \
 	else \
