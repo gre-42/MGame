@@ -79,12 +79,8 @@
       config.canvas.height = document.body.clientHeight;
       const params = new URLSearchParams(window.location.search);
       params.forEach((value, key) => {
-        if (value === "" || value === "true" || value === "1") {
-            config.arguments.push("--" + key);
-        } else {
-            config.arguments.push("--" + key);
-            config.arguments.push(value);
-        }
+        config.arguments.push("--" + key);
+        config.arguments.push(value);
       });
       createModule(config).then((Module) => {
         console.log("WASM Module successfully initialized!");
