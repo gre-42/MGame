@@ -11,7 +11,7 @@
         "object_cluster_width": "%object_cluster_width",
         "name": "osm_map",
         "filenames": "%osm_layers",
-        "cache_filename": "file://$loaded_level_id.cereal.binary",
+        "cache_filename": "file://level_cache/$loaded_level_id/cereal.binary",
         "heightmap": "file://$__DIR__/heightmap.pgm",
         "heightmap_dilation": 5,
         "terrain_textures": {

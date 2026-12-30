@@ -2,7 +2,6 @@
   {
     "call": "globals",
     "arguments": {
-      "loaded_level_id": "%selected_level_id",
       "game_mode": "rally",
       "aggregate_mode": "instances_sorted",
       "vip_name": "you",
@@ -13,7 +12,7 @@
         "scale": 1
       },
       "loaded_racing_line_track": "file://$__DIR__/racing_line_grossglockner_hochalpenstrasse.m",
-      "loaded_racing_line_playback": "file://$selected_level_id.checkpoints.m"
+      "loaded_racing_line_playback": "file://level_cache/$loaded_level_id/checkpoints.m"
     }
   },
   {"include": "scripts/include_all.scn.json"},
@@ -56,7 +55,7 @@
         "if_create_pc_car": "!if_spectator_mode",
         "if_pc_player_playback": false,
         "recordings_dir": "%__DIR__",
-        "checkpoints_file": "file://$loaded_level_id.checkpoints.m",
+        "checkpoints_file": "file://level_cache/$loaded_level_id/checkpoints.m",
         "checkpoints": null,
         "pacenotes_file": "file://$__DIR__/pacenotes.json",
         "if_playback_checkpoints": false,

@@ -2,7 +2,6 @@
   {
     "call": "globals",
     "arguments": {
-      "loaded_level_id": "%selected_level_id",
       "game_mode": "rally",
       "aggregate_mode": "instances_sorted",
       "vip_name": "you",
@@ -14,7 +13,7 @@
       },
       "loaded_game_level": "'1'",
       "loaded_racing_line_track": "file://$__DIR__/racing_line_nyc_track1.m",
-      "loaded_racing_line_playback": "file://$selected_level_id.checkpoints.m"
+      "loaded_racing_line_playback": "file://level_cache/$loaded_level_id/checkpoints.m"
     }
   },
   {"include": "scripts/include_all.scn.json"},

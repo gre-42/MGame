@@ -10,7 +10,7 @@
       "object_cluster_width": "%object_cluster_width",
       "name": "osm_map",
       "filenames": ["file://$__DIR__/map_retro_race_track1.osm"],
-      "cache_filename": "file://retro_race_track1.cereal.binary",
+      "cache_filename": "file://level_cache/$loaded_level_id/cereal.binary",
       "heightmap": "file://$__DIR__/../jb/heightmap.pgm",
       "height_scale": 3,
       "terrain_textures": {
@@ -96,7 +96,7 @@
         }],
       "racing_line_texture": "#racing_line",
       "racing_line_track": "file://$__DIR__/racing_line_retro_race_track1.m",
-      "racing_line_playback": "file://$loaded_level_id.checkpoints.m",
+      "racing_line_playback": "file://level_cache/$loaded_level_id/checkpoints.m",
       "near_wayside1_grass_resource_names": [
         "bflower2(p:0.01)(max_bdry:10)",
         "grass_tbdpec3r_Ground037_Sl_low(max_bdry:10)",

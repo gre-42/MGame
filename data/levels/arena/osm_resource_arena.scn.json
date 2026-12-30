@@ -11,7 +11,7 @@
       "object_cluster_width": "%object_cluster_width",
       "name": "osm_map",
       "filenames": ["file://$__DIR__/map_arena.osm"],
-      "cache_filename": "file://$loaded_level_id.cereal.binary",
+      "cache_filename": "file://level_cache/$loaded_level_id/cereal.binary",
       "heightmap": "file://$__DIR__/heightmap.pgm",
       "height_scale": 1e-1,
       "heightmap_extension": 100,

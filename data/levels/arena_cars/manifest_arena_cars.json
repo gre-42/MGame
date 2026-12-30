@@ -5,9 +5,17 @@
     "fixed": ["%if_devel", "(%user_count <= %max_users)"],
     "dynamic": "(%selected_game_mode in %game_modes)"
   },
-  "on_execute": {
-    "include": "scene_arena_cars.scn"
-  },
+  "on_execute": [
+    {
+      "call": "globals",
+      "arguments": {
+        "loaded_level_id": "arena_cars"
+      }
+    },
+    {
+      "include": "scene_arena_cars.scn"
+    }
+  ],
   "on_before_select": {
     "call": "globals",
     "arguments": {

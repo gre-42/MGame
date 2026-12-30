@@ -2,7 +2,6 @@
   {
     "call": "globals",
     "arguments": {
-      "loaded_level_id": "%selected_level_id",
       "aggregate_mode": "instances_sorted",
       "vip_name": "you",
       "player_seat": "driver",
@@ -52,7 +51,7 @@
         "if_create_pc_car": true,
         "if_pc_player_playback": false,
         "recordings_dir": "%__DIR__",
-        "checkpoints_file": "file://$loaded_level_id.checkpoints.m",
+        "checkpoints_file": "file://level_cache/$loaded_level_id/checkpoints.m",
         "checkpoints": null,
         "pacenotes_file": "file://$__DIR__/pacenotes.json",
         "if_playback_checkpoints": false,
