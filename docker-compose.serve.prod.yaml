@@ -30,7 +30,7 @@ services:
       - ./compression:/app/compression:ro
       - ./private:/app/private:ro
       - ./public/client:/app/public/client:ro
-      - ./public/fetch:/app/public/fetch:ro
+      - ./public/fetch:/app/public/fetch:rw
       - ./public/server:/app/public/server:ro
       - ./Mlib/E64URelease/Bin:/app/public/game:ro
 
