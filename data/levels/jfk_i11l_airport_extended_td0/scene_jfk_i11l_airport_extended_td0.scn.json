@@ -28,6 +28,7 @@
       "stadium_camera_position": [0, 500, 500],
       "score_board": "player|team|nkills",
       "osm_map_resource": "osm_resource_jfk_i11l_airport",
+      "osm_level_version": 1,
       "osm_insert": [
         {
           "osm": "file://$__DIR__/../nyc/map_nyc.osm",
@@ -78,6 +79,8 @@
         }
       ],
       "osm_heightmap": "file://$__DIR__/../jfk_i11l_airport_extended/heightmap.png",
+      "osm_with_bridges": false,
+      "osm_with_tunnels": false,
       "if_has_overlay": false,
       "if_primary_dirtmap": true,
       "if_extract_alignment_planes": false,
