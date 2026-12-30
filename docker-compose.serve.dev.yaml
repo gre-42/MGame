@@ -20,6 +20,7 @@ services:
       "--http_ip", "0.0.0.0",
       "--http_port", "8082",
       "--compressed",
+      "--devel_mode", "${DEVEL_MODE:-0}",
       "--flavor", "extended"
     ]
     environment:

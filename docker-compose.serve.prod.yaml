@@ -18,6 +18,7 @@ services:
       "--mesh", "obj.gz",
       "--animated_mesh", "mhx2.gz",
       "--compressed",
+      "--devel_mode", "${DEVEL_MODE:-0}",
       "--flavor", "extended"
     ]
     environment:
