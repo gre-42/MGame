@@ -10,7 +10,7 @@
       "object_cluster_width": "%object_cluster_width",
       "name": "osm_map",
       "filenames": ["file://$__DIR__/map_grossglockner_hochalpenstrasse.osm"],
-      "cache_filename": "file://level_cache/$loaded_level_id/cereal.binary",
+      "cache_filename": "file://level_cache/$loaded_level_id/geometry.cereal.binary",
       "heightmap": "file://$__DIR__/heightmap_large.png",
       "terrain_textures": {
         "grass": [

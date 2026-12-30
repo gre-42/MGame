@@ -9,7 +9,7 @@
       "dense_triangle_cluster_width": "%dense_triangle_cluster_width",
       "name": "osm_map_overlay",
       "filenames": ["file://$__DIR__/map_jb_wpts1.osm"],
-      "cache_filename": "file://level_cache/$loaded_level_id/cereal.binary",
+      "cache_filename": "file://level_cache/$loaded_level_id/geometry.cereal.binary",
       "with_terrain": false,
       "scale": 1,
       "base_osm_map_resource": "osm_map",
