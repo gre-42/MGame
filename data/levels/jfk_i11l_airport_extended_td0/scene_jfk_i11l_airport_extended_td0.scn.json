@@ -28,7 +28,7 @@
       "stadium_camera_position": [0, 500, 500],
       "score_board": "player|team|nkills",
       "osm_map_resource": "osm_resource_jfk_i11l_airport",
-      "osm_level_version": 1,
+      "osm_level_version": 2,
       "osm_insert": [
         {
           "osm": "file://$__DIR__/../nyc/map_nyc.osm",
@@ -43,7 +43,7 @@
       ],
       "osm_generate_inserts": [
         {
-          "domain": {"min": [-10000, -10000], "max": [10000, 10000]},
+          "domain": {"min": [-5000, -5000], "max": [5001, 5001]},
           "cell_size": [5000, 5000],
           "translation_noise": [3000, 3000],
           "rotations": [0, 90, 180, 270],
