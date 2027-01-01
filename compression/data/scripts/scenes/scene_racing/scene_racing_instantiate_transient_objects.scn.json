@@ -88,6 +88,14 @@
                 }
               },
               {
+                "call": "set_spawn_infos",
+                "arguments": {
+                  "name": "$vip_name-_$full_user_name",
+                  "is_parking": false,
+                  "is_pedestrian": false
+                }
+              },
+              {
                 "call": "spawn",
                 "arguments": {
                   "spawner": "$vip_name-_$full_user_name",

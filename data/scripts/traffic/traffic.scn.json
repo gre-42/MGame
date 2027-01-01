@@ -151,6 +151,14 @@
             }
           }
         }
+      },
+      {
+        "call": "set_spawn_infos",
+        "arguments": {
+          "name": "%spawner_name",
+          "is_parking": false,
+          "is_pedestrian": true
+        }
       }
     ]
   },
@@ -240,6 +248,14 @@
               }
             }
           ]
+        }
+      },
+      {
+        "call": "set_spawn_infos",
+        "arguments": {
+          "name": "%spawner_name",
+          "is_parking": false,
+          "is_pedestrian": false
         }
       }
     ]

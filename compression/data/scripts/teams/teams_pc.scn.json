@@ -125,6 +125,14 @@
             "playback": "teams.create_avatar_for_pc"
           }
         }
+      },
+      {
+        "call": "set_spawn_infos",
+        "arguments": {
+          "name": "%spawner_name",
+          "is_parking": false,
+          "is_pedestrian": false
+        }
       }
     ]
   },
@@ -144,6 +152,14 @@
           "macro": {
             "playback": "teams.create_car_for_pc"
           }
+        }
+      },
+      {
+        "call": "set_spawn_infos",
+        "arguments": {
+          "name": "%spawner_name",
+          "is_parking": false,
+          "is_pedestrian": false
         }
       }
     ]

@@ -58,6 +58,14 @@
             "playback": "teams.create_avatar_for_spawner"
           }
         }
+      },
+      {
+        "call": "set_spawn_infos",
+        "arguments": {
+          "name": "%spawner_name",
+          "is_parking": false,
+          "is_pedestrian": false
+        }
       }
     ]
   },
@@ -87,6 +95,14 @@
           "macro": {
             "playback": "teams.create_car_for_spawner"
           }
+        }
+      },
+      {
+        "call": "set_spawn_infos",
+        "arguments": {
+          "name": "%spawner_name",
+          "is_parking": false,
+          "is_pedestrian": false
         }
       }
     ]
