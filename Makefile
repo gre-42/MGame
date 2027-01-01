@@ -34,8 +34,10 @@ ifeq ($(COMPRESSED),1)
 	override ASSET_DIRS := compression/data;compression/dest/compressed;compression/dest/compressed.extended;compression/dest/compressed.private
 	override FILE_EXT_ARGS := --mesh obj.gz --animated_mesh mhx2.gz --audio mp3 --compressed
 	APP_RELDIR := .vanilla_rally_compressed
+	TMP_RELDIR := vanilla_rally_compressed
 else
 	APP_RELDIR := .vanilla_rally
+	TMP_RELDIR := vanilla_rally
 endif
 ifeq ($(HEADLESS),1)
 	override RUN_ARGS :=          \
@@ -189,8 +191,9 @@ run:
 	ENABLE_OSM_MAP_CACHE=$(CACHE)                                  \
 	$(LIMIT_ARGS) $(FPS_ARGS) $(PERF_ARGS) $(GDB_ARGS) "$(BIN_DIR)/render_scene_file"        \
 	    "$(LEVEL)"                                                 \
+	    --tmp_reldir "$(TMP_RELDIR)"                              \
+	    --app_reldir "$(APP_RELDIR)"                               \
 	    --resources "$(ASSET_DIRS)"                                \
-	    --app_reldir "$(APP_RELDIR)"                                   \
 	    --print_render_residual_time                               \
 	    $(SHOW_MOUSE_CURSOR_ARGS)                                  \
 	    $(PRINT_MATERIALS_ARGS)                                    \
